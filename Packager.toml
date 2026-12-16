@@ -1,0 +1,66 @@
+# =============================================================================
+# Wuerfel — Cross-Platform Packaging Configuration (cargo-packager)
+# =============================================================================
+# Supports Apple Silicon macOS (aarch64), Intel macOS (x86_64), and Windows (x64).
+# Bundles both local 10M Q8 neural models (`models/*_q8.mai`) and Mozart icons.
+#
+# Quick build all 3 platforms (automatically copies binaries from Cargo cache
+# into target/release before packaging):
+#   bash scripts/package_all.sh
+#
+# Or run individually:
+#   # macOS Apple Silicon (.app & .dmg)
+#   cargo build --release --target aarch64-apple-darwin -p wuerfel-ui -p wuerfel-aiep
+#   cargo packager --release --target aarch64-apple-darwin -f app,dmg
+#
+#   # macOS Intel (.app & .dmg)
+#   cargo build --release --target x86_64-apple-darwin -p wuerfel-ui -p wuerfel-aiep
+#   cargo packager --release --target x86_64-apple-darwin -f app,dmg
+#
+#   # Windows x64 (NSIS installer .exe via cargo-zigbuild + makensis)
+#   cargo zigbuild --release --target x86_64-pc-windows-gnu -p wuerfel-ui -p wuerfel-aiep
+#   cargo packager --release --target x86_64-pc-windows-gnu -f nsis
+# =============================================================================
+
+name = "wuerfel"
+product-name = "Wuerfel"
+identifier = "dev.wuerfel.composer"
+version = "1.0.0"
+description = "Mozart-inspired glass-box combinatorial, proportional & dual-AI music composition studio"
+long-description = """
+Wuerfel is a glass-box symbolic music composition studio in pure Rust featuring 14 composer DNA
+libraries, Golden Ratio & Fibonacci tension arcs, Hookpad piano roll editing, 3-voice .sf2
+SoundFont playback, and two local 10M Q8 neural models (Command AI + Piano Melody AI).
+"""
+category = "Music"
+authors = ["Saxon Studio"]
+out-dir = "target/release"
+
+# Desktop GUI (main) + AIEP/MCP CLI companion binary
+binaries = [
+  { path = "wuerfel-ui", main = true },
+  { path = "wuerfel-ai", main = false }
+]
+
+# External runtime files bundled inside macOS .app/Contents/Resources and Windows install dir
+resources = [
+  "models/wuerfel_10m_q8.mai",
+  "models/wuerfel_piano_10m_q8.mai",
+  "README.md",
+  "LICENSE"
+]
+
+# Default formats (overridden per-target via -f app,dmg or -f nsis)
+formats = [
+  "app",
+  "dmg"
+]
+
+# Cross-platform Mozart figurehead icons (cargo-packager auto-generates .icns from .png on macOS)
+icons = [
+  "assets/icon.ico",
+  "assets/icon.png"
+]
+
+[nsis]
+compression = "zlib"

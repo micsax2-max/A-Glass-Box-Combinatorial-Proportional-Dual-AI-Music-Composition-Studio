@@ -1,0 +1,24 @@
+[package]
+name = "wuerfel-aiep"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "AIEP v0.1 music composition engine and inbuilt micro-ai bridge for Wuerfel"
+
+[lib]
+name = "wuerfel_aiep"
+path = "src/lib.rs"
+
+[[bin]]
+name = "wuerfel-ai"
+path = "src/main.rs"
+
+[dependencies]
+aiep-core = { path = "../aiep-core" }
+micro-ai = { path = "../micro-ai" }
+wuerfel-engine = { path = "../engine" }
+wuerfel-output = { path = "../output", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+midly = "0.5"
+rayon = "1.10"

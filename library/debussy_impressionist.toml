@@ -1,0 +1,168 @@
+# Claude Debussy Impressionist Texture DNA Library (Public Domain, 1888-1918)
+# Interval-relative snippets adapted from Clair de Lune, Arabesque No. 1,
+# Prelude a l'apres-midi d'un faune, La Cathedrale Engloutie, La Fille aux Cheveux de Lin,
+# and Reflets dans l'eau.
+# Timing: PPQN = 480 (quarter = 480, eighth = 240, sixteenth = 120, 4/4 bar = 1920)
+
+# ============================================================================
+# MELODY SNIPPETS (Clair de Lune, Faun, Arabesque, Flaxen Hair, Water)
+# ============================================================================
+
+[[fragments]]
+id = "deb_clair_de_lune"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.24, density = 0.26, dissonance = 0.20, register = 0.56 }
+notes = [
+  # Inspired by Clair de Lune (Suite bergamasque): luminous descending sigh
+  { offset = 240,  duration = 720, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 68 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 64 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 60 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 62 },
+]
+
+[[fragments]]
+id = "deb_flaxen_hair"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.32, density = 0.36, dissonance = 0.14, register = 0.58 }
+notes = [
+  # Inspired by La Fille aux Cheveux de Lin: pure pentatonic modal melody
+  { offset = 0,    duration = 480, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 72 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 0 }, octave_offset = 1, velocity = 68 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = -2 }, octave_offset = 1, velocity = 66 },
+  { offset = 960,  duration = 480, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 74 },
+  { offset = 1440, duration = 480, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 70 },
+]
+
+[[fragments]]
+id = "deb_faun_arabesque"
+role = "Melody"
+length = 1920
+functions = ["Predominant", "Dominant"]
+tension = { overall = 0.56, density = 0.58, dissonance = 0.62, register = 0.66 }
+notes = [
+  # Inspired by Prelude to the Afternoon of a Faun: languid chromatic/Lydian flute line
+  { offset = 0,    duration = 480, pitch = { kind = "scale_degree", degree = 3, accidental = 1 }, octave_offset = 1, velocity = 74 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 70 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 68 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 66 },
+  { offset = 1200, duration = 240, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 70 },
+  { offset = 1440, duration = 480, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 76 },
+]
+
+[[fragments]]
+id = "deb_arabesque_ripple"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.68, density = 0.80, dissonance = 0.24, register = 0.74 }
+notes = [
+  # Inspired by Arabesque No. 1: cascading pentatonic & triadic ripples
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 76 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 72 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 76 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 80 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 82 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 78 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 74 },
+]
+
+[[fragments]]
+id = "deb_reflets_shimmer"
+role = "Melody"
+length = 1920
+functions = ["Dominant", "Predominant"]
+tension = { overall = 0.90, density = 0.92, dissonance = 0.54, register = 0.92 }
+notes = [
+  # Inspired by Reflets dans l'eau: glistening water-droplet 16th-note cascade
+  { offset = 0,    duration = 120, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 88 },
+  { offset = 120,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 82 },
+  { offset = 240,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 360,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 92 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 8 }, octave_offset = 1, velocity = 94 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 88 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 84 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 80 },
+]
+
+[[fragments]]
+id = "deb_cathedral_dissolve"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.14, density = 0.10, dissonance = 0.12, register = 0.42 }
+allow_tail_glue = false
+notes = [
+  { offset = 0, duration = 1880, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 60 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT SNIPPETS (Sunken Cathedral Planing & Liquid Harp Wash)
+# ============================================================================
+
+[[fragments]]
+id = "deb_cathedral_planing"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.22, density = 0.18, dissonance = 0.20, register = 0.46 }
+notes = [
+  # La Cathedrale Engloutie resonant open-fifth/ninth planing organum
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 0 }, velocity = 56 },
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 2 }, velocity = 54 },
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 3 }, velocity = 52 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 0 }, velocity = 54 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 2 }, velocity = 52 },
+]
+
+[[fragments]]
+id = "deb_clair_harp_wash"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.74, density = 0.84, dissonance = 0.28, register = 0.62 }
+notes = [
+  # Liquid wide-span Clair de Lune / Harp arpeggio wash
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 60 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 58 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 62 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 4 }, velocity = 64 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 62 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 58 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 60 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 4 }, velocity = 62 },
+]
+
+# ============================================================================
+# BASS SNIPPETS (Sunken Bell Fifth-Pedal & Floating Resonance)
+# ============================================================================
+
+[[fragments]]
+id = "deb_cathedral_bell_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.18, density = 0.12, dissonance = 0.10, register = 0.26 }
+notes = [
+  { offset = 0, duration = 1880, pitch = { kind = "chord_tone", index = 0 }, velocity = 70 },
+  { offset = 0, duration = 1880, pitch = { kind = "chord_tone", index = 2 }, velocity = 62 },
+]
+
+[[fragments]]
+id = "deb_water_swell_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.64, density = 0.54, dissonance = 0.20, register = 0.44 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 76 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 70 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 3 }, velocity = 74 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 68 },
+]

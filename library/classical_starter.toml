@@ -1,0 +1,339 @@
+# Built-in Classical / Mozartian Starter DNA Library for Wuerfel
+# Timing: PPQN = 480 (quarter = 480, eighth = 240, sixteenth = 120, half = 960, 4/4 bar = 1920)
+# All pitches are interval-relative (ChordTone or ScaleDegree) so every fragment adapts
+# automatically to any Key, Mode, or Chord progression.
+
+# ============================================================================
+# MELODY FRAGMENTS
+# ============================================================================
+
+[[fragments]]
+id = "mel_tonic_calm_01"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.22, density = 0.20, dissonance = 0.10, register = 0.35 }
+notes = [
+  { offset = 0,    duration = 960, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 78 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 76 },
+]
+
+[[fragments]]
+id = "mel_tonic_lyrical_02"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.42, density = 0.40, dissonance = 0.25, register = 0.50 }
+notes = [
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 78 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 76 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 76 },
+]
+
+[[fragments]]
+id = "mel_tonic_arpeggio_03"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.62, density = 0.65, dissonance = 0.20, register = 0.68 }
+notes = [
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 86 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 85 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 88 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+]
+
+[[fragments]]
+id = "mel_tonic_soaring_04"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.86, density = 0.82, dissonance = 0.45, register = 0.90 }
+notes = [
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 0, velocity = 96 },
+  { offset = 240,  duration = 240, pitch = { kind = "scale_degree", degree = 8 }, octave_offset = 0, velocity = 92 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 9 }, octave_offset = 0, velocity = 95 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 8 }, octave_offset = 0, velocity = 90 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 0, velocity = 94 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 0, velocity = 90 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 0, velocity = 92 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 0, velocity = 96 },
+]
+
+[[fragments]]
+id = "mel_tonic_peak_05"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.90, density = 0.85, dissonance = 0.45, register = 0.85 }
+notes = [
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 95 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 98 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 96 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+]
+
+[[fragments]]
+id = "mel_predom_gentle_01"
+role = "Melody"
+length = 1920
+functions = ["Predominant"]
+tension = { overall = 0.30, density = 0.28, dissonance = 0.20, register = 0.42 }
+notes = [
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 960,  duration = 960, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+]
+
+[[fragments]]
+id = "mel_predom_suspension_02"
+role = "Melody"
+length = 1920
+functions = ["Predominant"]
+tension = { overall = 0.58, density = 0.55, dissonance = 0.55, register = 0.60 }
+notes = [
+  { offset = 0,    duration = 480, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 86 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 82 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 84 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 88 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+]
+
+[[fragments]]
+id = "mel_predom_surge_03"
+role = "Melody"
+length = 1920
+functions = ["Predominant"]
+tension = { overall = 0.84, density = 0.80, dissonance = 0.50, register = 0.85 }
+notes = [
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 90 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 88 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 92 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 95 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 98 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 94 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 92 },
+]
+
+[[fragments]]
+id = "mel_dom_poised_01"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.36, density = 0.32, dissonance = 0.35, register = 0.45 }
+notes = [
+  { offset = 0,    duration = 960, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 82 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+]
+
+[[fragments]]
+id = "mel_dom_drive_02"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.66, density = 0.68, dissonance = 0.55, register = 0.65 }
+notes = [
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 88 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 84 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 86 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 84 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 90 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 92 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 88 },
+]
+
+[[fragments]]
+id = "mel_dom_climax_03"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.94, density = 0.92, dissonance = 0.78, register = 0.95 }
+notes = [
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 98 },
+  { offset = 240,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 92 },
+  { offset = 360,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 95 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 100 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 96 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 96 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 96 },
+]
+
+[[fragments]]
+id = "mel_cadence_resolve_01"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.16, density = 0.15, dissonance = 0.05, register = 0.35 }
+allow_tail_glue = false
+notes = [
+  { offset = 0,   duration = 480,  pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 480, duration = 1440, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 76 },
+]
+
+[[fragments]]
+id = "mel_cadence_graceful_02"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.28, density = 0.30, dissonance = 0.15, register = 0.42 }
+allow_tail_glue = false
+notes = [
+  { offset = 0,   duration = 240,  pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 240, duration = 240,  pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 480, duration = 1440, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT FRAGMENTS (Inner Harmony / Alberti Patterns)
+# ============================================================================
+
+[[fragments]]
+id = "acc_pad_half_01"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.20, density = 0.18, dissonance = 0.10, register = 0.40 }
+notes = [
+  { offset = 0,   duration = 960, pitch = { kind = "chord_tone", index = 0 }, velocity = 60 },
+  { offset = 0,   duration = 960, pitch = { kind = "chord_tone", index = 1 }, velocity = 58 },
+  { offset = 960, duration = 960, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 960, duration = 960, pitch = { kind = "chord_tone", index = 2 }, velocity = 58 },
+]
+
+[[fragments]]
+id = "acc_pulse_quarter_02"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.48, density = 0.48, dissonance = 0.15, register = 0.50 }
+notes = [
+  { offset = 0,    duration = 440, pitch = { kind = "chord_tone", index = 0 }, velocity = 66 },
+  { offset = 480,  duration = 440, pitch = { kind = "chord_tone", index = 1 }, velocity = 62 },
+  { offset = 960,  duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 64 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 1 }, velocity = 62 },
+]
+
+[[fragments]]
+id = "acc_alberti_classical_03"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.72, density = 0.75, dissonance = 0.20, register = 0.55 }
+notes = [
+  { offset = 0,    duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 68 },
+  { offset = 240,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 64 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 960,  duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 68 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 1440, duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 64 },
+  { offset = 1680, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+]
+
+[[fragments]]
+id = "acc_alberti_drive_04"
+role = "Accompaniment"
+length = 1920
+functions = ["Predominant", "Dominant", "Tonic"]
+tension = { overall = 0.90, density = 0.88, dissonance = 0.35, register = 0.65 }
+notes = [
+  { offset = 0,    duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 74 },
+  { offset = 240,  duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 68 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 72 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 3 }, velocity = 74 },
+  { offset = 960,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 72 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 68 },
+  { offset = 1440, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 72 },
+  { offset = 1680, duration = 220, pitch = { kind = "chord_tone", index = 3 }, velocity = 76 },
+]
+
+[[fragments]]
+id = "acc_cadence_warm_05"
+role = "Accompaniment"
+length = 1920
+functions = ["Cadential"]
+tension = { overall = 0.18, density = 0.12, dissonance = 0.05, register = 0.40 }
+notes = [
+  { offset = 0, duration = 1860, pitch = { kind = "chord_tone", index = 0 }, velocity = 62 },
+  { offset = 0, duration = 1860, pitch = { kind = "chord_tone", index = 1 }, velocity = 60 },
+  { offset = 0, duration = 1860, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+]
+
+# ============================================================================
+# BASS FRAGMENTS
+# ============================================================================
+
+[[fragments]]
+id = "bas_pedal_whole_01"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.18, density = 0.12, dissonance = 0.05, register = 0.30 }
+notes = [
+  { offset = 0, duration = 1860, pitch = { kind = "chord_tone", index = 0 }, velocity = 76 },
+]
+
+[[fragments]]
+id = "bas_half_fifth_02"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.38, density = 0.30, dissonance = 0.10, register = 0.38 }
+notes = [
+  { offset = 0,   duration = 920, pitch = { kind = "chord_tone", index = 0 }, velocity = 78 },
+  { offset = 960, duration = 920, pitch = { kind = "chord_tone", index = 2 }, velocity = 74 },
+]
+
+[[fragments]]
+id = "bas_walking_quarter_03"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.62, density = 0.60, dissonance = 0.18, register = 0.45 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 82 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, velocity = 76 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 80 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 1 }, velocity = 76 },
+]
+
+[[fragments]]
+id = "bas_octave_drive_04"
+role = "Bass"
+length = 1920
+functions = ["Predominant", "Dominant", "Tonic"]
+tension = { overall = 0.88, density = 0.82, dissonance = 0.25, register = 0.55 }
+notes = [
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 88 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 84 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 88 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 82 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 86 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 82 },
+]
+
+[[fragments]]
+id = "bas_cadence_final_05"
+role = "Bass"
+length = 1920
+functions = ["Cadential"]
+tension = { overall = 0.15, density = 0.12, dissonance = 0.05, register = 0.25 }
+notes = [
+  { offset = 0,   duration = 480,  pitch = { kind = "chord_tone", index = 2 }, velocity = 78 },
+  { offset = 480, duration = 1400, pitch = { kind = "chord_tone", index = 0 }, velocity = 82 },
+]

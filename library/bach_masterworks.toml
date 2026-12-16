@@ -1,0 +1,219 @@
+# J.S. Bach Masterworks DNA Library (Public Domain, 1717-1750)
+# Interval-relative snippets adapted from Bach's Inventions, WTC Preludes, Cello Suites,
+# Goldberg Variations, Brandenburg Concertos, and Chorales.
+# Timing: PPQN = 480 (quarter = 480, eighth = 240, sixteenth = 120, 4/4 bar = 1920)
+
+# ============================================================================
+# MELODY SNIPPETS (Inventions, Minuets, Goldberg Aria, Toccata & Fugue)
+# ============================================================================
+
+[[fragments]]
+id = "bach_inv1_subject"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.54, density = 0.72, dissonance = 0.25, register = 0.58 }
+notes = [
+  # Inspired by Invention No. 1 (BWV 772): 1-2-3-4-2-3-1 | 5-8-7-8
+  { offset = 120,  duration = 120, pitch = { kind = "scale_degree", degree = 0 }, octave_offset = 1, velocity = 82 },
+  { offset = 240,  duration = 120, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 360,  duration = 120, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 480,  duration = 120, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 600,  duration = 120, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 720,  duration = 120, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 840,  duration = 120, pitch = { kind = "scale_degree", degree = 0 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 88 },
+  { offset = 1200, duration = 240, pitch = { kind = "scale_degree", degree = 7 }, octave_offset = 1, velocity = 90 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 6 }, octave_offset = 1, velocity = 86 },
+  { offset = 1680, duration = 240, pitch = { kind = "scale_degree", degree = 7 }, octave_offset = 1, velocity = 88 },
+]
+
+[[fragments]]
+id = "bach_inv4_sweep"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.72, density = 0.85, dissonance = 0.35, register = 0.68 }
+notes = [
+  # Inspired by Invention No. 4 (BWV 775): ascending & descending scalar 16ths
+  { offset = 0,    duration = 120, pitch = { kind = "scale_degree", degree = 0 }, octave_offset = 1, velocity = 88 },
+  { offset = 120,  duration = 120, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 84 },
+  { offset = 240,  duration = 120, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 360,  duration = 120, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 88 },
+  { offset = 480,  duration = 120, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 90 },
+  { offset = 600,  duration = 120, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 92 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 88 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 1200, duration = 240, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 1680, duration = 240, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 84 },
+]
+
+[[fragments]]
+id = "bach_inv8_arpeggio"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.64, density = 0.70, dissonance = 0.20, register = 0.72 }
+notes = [
+  # Inspired by Invention No. 8 (BWV 779): joyful leaping chord-tone subject
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 86 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 84 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 88 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 92 },
+  { offset = 1200, duration = 240, pitch = { kind = "scale_degree", degree = 6 }, octave_offset = 1, velocity = 86 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 84 },
+  { offset = 1680, duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 86 },
+]
+
+[[fragments]]
+id = "bach_goldberg_aria"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.24, density = 0.28, dissonance = 0.20, register = 0.48 }
+notes = [
+  # Inspired by Goldberg Variations Aria (BWV 988): serene ornamented cantabile
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 76 },
+  { offset = 720,  duration = 120, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 72 },
+  { offset = 840,  duration = 120, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 70 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 72 },
+]
+
+[[fragments]]
+id = "bach_minuet_g"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.36, density = 0.44, dissonance = 0.15, register = 0.52 }
+notes = [
+  # Inspired by Minuet in G (BWV Anh. 114): 5 | 1-2-3-4 | 5 | 1
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 0 }, octave_offset = 1, velocity = 78 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 1200, duration = 240, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 82 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+]
+
+[[fragments]]
+id = "bach_jesu_joy"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.48, density = 0.62, dissonance = 0.18, register = 0.56 }
+notes = [
+  # Inspired by Jesu, Joy of Man's Desiring (BWV 147): flowing stepwise chorale garland
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+  { offset = 240,  duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 80 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+]
+
+[[fragments]]
+id = "bach_toccata_mordent"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.94, density = 0.92, dissonance = 0.72, register = 0.88 }
+notes = [
+  # Inspired by Toccata & Fugue in D Minor (BWV 565): dramatic mordent + descending cascade
+  { offset = 0,    duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 100 },
+  { offset = 120,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 102 },
+  { offset = 480,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 600,  duration = 120, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+  { offset = 720,  duration = 120, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 90 },
+  { offset = 840,  duration = 120, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 94 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 98 },
+]
+
+[[fragments]]
+id = "bach_chorale_cadence"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.16, density = 0.22, dissonance = 0.10, register = 0.40 }
+allow_tail_glue = false
+notes = [
+  # Classic Bach 4-3 suspension / leading-tone chorale cadence
+  { offset = 0,   duration = 240,  pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 240, duration = 240,  pitch = { kind = "scale_degree", degree = -1 }, octave_offset = 1, velocity = 80 },
+  { offset = 480, duration = 1440, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 84 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT SNIPPETS (WTC Prelude No. 1 BWV 846 & Chorale Inner Voices)
+# ============================================================================
+
+[[fragments]]
+id = "bach_wtc1_prelude_arp"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.68, density = 0.85, dissonance = 0.18, register = 0.58 }
+notes = [
+  # Iconic WTC Book I Prelude No. 1 (BWV 846) broken-chord wave
+  { offset = 0,    duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 66 },
+  { offset = 240,  duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 62 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 68 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 3 }, velocity = 70 },
+  { offset = 960,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 66 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 3 }, velocity = 70 },
+  { offset = 1440, duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 64 },
+  { offset = 1680, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 66 },
+]
+
+[[fragments]]
+id = "bach_chorale_inner"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.24, density = 0.25, dissonance = 0.14, register = 0.45 }
+notes = [
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 1 }, velocity = 62 },
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 1 }, velocity = 60 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 2 }, velocity = 62 },
+]
+
+# ============================================================================
+# BASS SNIPPETS (Cello Suite No. 1 BWV 1007 & Goldberg Ground Bass)
+# ============================================================================
+
+[[fragments]]
+id = "bach_cello_suite1_roll"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.72, density = 0.78, dissonance = 0.16, register = 0.50 }
+notes = [
+  # Inspired by Cello Suite No. 1 Prelude (BWV 1007): 1-5-3'-2'-3'-5-3'-5
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 84 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 78 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 4 }, velocity = 82 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 76 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 4 }, velocity = 82 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 78 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 4 }, velocity = 80 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 78 },
+]
+
+[[fragments]]
+id = "bach_goldberg_ground"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.22, density = 0.20, dissonance = 0.08, register = 0.30 }
+notes = [
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 0 }, velocity = 80 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 74 },
+]

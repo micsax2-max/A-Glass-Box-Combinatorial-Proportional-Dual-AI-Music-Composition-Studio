@@ -1,0 +1,15 @@
+[package]
+name = "wuerfel-output"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = ["audio"]
+audio = ["dep:rustysynth", "dep:cpal"]
+
+[dependencies]
+wuerfel-engine = { path = "../engine" }
+midly = "0.5"
+thiserror = "2"
+rustysynth = { version = "1.3", optional = true }
+cpal = { version = "0.15", optional = true }

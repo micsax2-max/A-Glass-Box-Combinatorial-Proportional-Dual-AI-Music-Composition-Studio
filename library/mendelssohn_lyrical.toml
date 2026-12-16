@@ -1,0 +1,199 @@
+# Felix Mendelssohn Lyrical DNA Library (Public Domain, 1826-1847)
+# Interval-relative snippets adapted from Violin Concerto in E Minor (Op. 64),
+# Songs Without Words (Spring Song, Venetian Boat Song, Op. 19/1),
+# A Midsummer Night's Dream, Hebrides Overture, and Italian Symphony.
+# Timing: PPQN = 480 (quarter = 480, eighth = 240, sixteenth = 120, 4/4 bar = 1920)
+
+# ============================================================================
+# MELODY SNIPPETS (Violin Concerto, Spring Song, Songs Without Words, Scherzo)
+# ============================================================================
+
+[[fragments]]
+id = "mend_violin_concerto"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.44, density = 0.36, dissonance = 0.22, register = 0.68 }
+notes = [
+  # Inspired by Violin Concerto in E Minor (Op. 64): soaring cantabile arch
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 88 },
+  { offset = 960,  duration = 480, pitch = { kind = "scale_degree", degree = 6 }, octave_offset = 1, velocity = 84 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 80 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+]
+
+[[fragments]]
+id = "mend_spring_song"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.36, density = 0.46, dissonance = 0.14, register = 0.60 }
+notes = [
+  # Inspired by Spring Song (Op. 62 No. 6): luminous lilting grace-note melody
+  { offset = 0,    duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 74 },
+  { offset = 120,  duration = 360, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 76 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 82 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+]
+
+[[fragments]]
+id = "mend_song_op19_1"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.22, density = 0.24, dissonance = 0.12, register = 0.50 }
+notes = [
+  # Inspired by Songs Without Words (Op. 19 No. 1): pure vocal cantabile
+  { offset = 0,    duration = 960, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+]
+
+[[fragments]]
+id = "mend_venetian_boat"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.30, density = 0.34, dissonance = 0.20, register = 0.52 }
+notes = [
+  # Inspired by Venetian Boat Song (Op. 30 No. 6): gentle swaying lyrical arch
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 74 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+]
+
+[[fragments]]
+id = "mend_hebrides_swell"
+role = "Melody"
+length = 1920
+functions = ["Predominant", "Dominant"]
+tension = { overall = 0.64, density = 0.62, dissonance = 0.30, register = 0.70 }
+notes = [
+  # Inspired by Hebrides Overture / Fingal's Cave (Op. 26): sweeping sea-wave motif
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 84 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 88 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 92 },
+]
+
+[[fragments]]
+id = "mend_midsummer_scherzo"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Dominant"]
+tension = { overall = 0.80, density = 0.88, dissonance = 0.25, register = 0.82 }
+notes = [
+  # Inspired by A Midsummer Night's Dream (Op. 61): gossamer staccato fairy sparkle
+  { offset = 0,    duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+  { offset = 120,  duration = 120, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 74 },
+  { offset = 240,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+  { offset = 360,  duration = 120, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 84 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 120, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 1080, duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 76 },
+  { offset = 1200, duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 82 },
+  { offset = 1320, duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 86 },
+]
+
+[[fragments]]
+id = "mend_italian_soar"
+role = "Melody"
+length = 1920
+functions = ["Dominant", "Predominant"]
+tension = { overall = 0.92, density = 0.86, dissonance = 0.48, register = 0.90 }
+notes = [
+  # Inspired by Italian Symphony (Op. 90): radiant buoyant climax
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 94 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 100 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 104 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 98 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 96 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+]
+
+[[fragments]]
+id = "mend_lyrical_cadence"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.16, density = 0.18, dissonance = 0.08, register = 0.42 }
+allow_tail_glue = false
+notes = [
+  { offset = 0,   duration = 480,  pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 480, duration = 1440, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 72 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT SNIPPETS (Songs Without Words Harp Wave & Gossamer Pulse)
+# ============================================================================
+
+[[fragments]]
+id = "mend_song_harp_arp"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.52, density = 0.72, dissonance = 0.15, register = 0.54 }
+notes = [
+  # Flowing harp-like Songs Without Words accompaniment
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 60 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 58 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 62 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 64 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 58 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 62 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 58 },
+]
+
+[[fragments]]
+id = "mend_gossamer_chords"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.24, density = 0.30, dissonance = 0.10, register = 0.46 }
+notes = [
+  { offset = 240,  duration = 440, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 240,  duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 54 },
+  { offset = 1200, duration = 440, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 1200, duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 54 },
+]
+
+# ============================================================================
+# BASS SNIPPETS (Singing Cello Arch & Hebrides Sea Wave)
+# ============================================================================
+
+[[fragments]]
+id = "mend_cello_song_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.24, density = 0.24, dissonance = 0.08, register = 0.34 }
+notes = [
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 0 }, velocity = 76 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 2 }, velocity = 72 },
+]
+
+[[fragments]]
+id = "mend_hebrides_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.72, density = 0.64, dissonance = 0.16, register = 0.46 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 84 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 78 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 80 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 3 }, velocity = 86 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 80 },
+]

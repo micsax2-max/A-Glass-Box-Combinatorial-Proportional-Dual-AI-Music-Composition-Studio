@@ -1,0 +1,228 @@
+# Frederic Chopin Piano DNA Library (Public Domain, 1828-1849)
+# Interval-relative solo piano snippets adapted from Nocturnes (Op. 9/2, Op. posth.),
+# Preludes (Op. 28/4, Op. 28/15), Waltzes (Op. 64), Ballade No. 1, and Fantasie-Impromptu.
+# Timing: PPQN = 480 (quarter = 480, eighth = 240, sixteenth = 120, 4/4 bar = 1920)
+
+# ============================================================================
+# MELODY SNIPPETS (Bel Canto Nocturnes, Fioritura, Waltzes, Impromptu)
+# ============================================================================
+
+[[fragments]]
+id = "chop_nocturne_op9_2"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.28, density = 0.30, dissonance = 0.22, register = 0.56 }
+notes = [
+  # Inspired by Nocturne in Eb Major (Op. 9 No. 2): soaring 5 -> 3' bel canto arch
+  { offset = 0,    duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 0, velocity = 70 },
+  { offset = 240,  duration = 720, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 72 },
+]
+
+[[fragments]]
+id = "chop_nocturne_csmin"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.42, density = 0.44, dissonance = 0.38, register = 0.54 }
+notes = [
+  # Inspired by Nocturne in C# Minor (Op. posth.): poignant appoggiatura + fioritura turn
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 76 },
+  { offset = 720,  duration = 120, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 72 },
+  { offset = 840,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 70 },
+  { offset = 960,  duration = 120, pitch = { kind = "scale_degree", degree = 3, accidental = 1 }, octave_offset = 1, velocity = 72 },
+  { offset = 1080, duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 74 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 68 },
+]
+
+[[fragments]]
+id = "chop_prelude_emin_sigh"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.20, density = 0.16, dissonance = 0.34, register = 0.46 }
+notes = [
+  # Inspired by Prelude in E Minor (Op. 28 No. 4): haunting slow descending sigh
+  { offset = 0,    duration = 1440, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 66 },
+  { offset = 1440, duration = 480,  pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 62 },
+]
+
+[[fragments]]
+id = "chop_raindrop_cantabile"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.32, density = 0.32, dissonance = 0.18, register = 0.50 }
+notes = [
+  # Inspired by Raindrop Prelude (Op. 28 No. 15): tender lyrical phrase
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 70 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 72 },
+  { offset = 960,  duration = 720, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 70 },
+]
+
+[[fragments]]
+id = "chop_waltz_filigree"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.64, density = 0.76, dissonance = 0.35, register = 0.72 }
+notes = [
+  # Inspired by Waltz Op. 64: sparkling spinning piano filigree
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 240,  duration = 120, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 78 },
+  { offset = 360,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 88 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+]
+
+[[fragments]]
+id = "chop_ballade_climax"
+role = "Melody"
+length = 1920
+functions = ["Dominant", "Predominant"]
+tension = { overall = 0.88, density = 0.82, dissonance = 0.62, register = 0.88 }
+notes = [
+  # Inspired by Ballade No. 1 (Op. 23): passionate sweeping climax peak
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 100 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 8 }, octave_offset = 1, velocity = 104 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 98 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 98 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+]
+
+[[fragments]]
+id = "chop_impromptu_cascade"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.96, density = 0.96, dissonance = 0.72, register = 0.94 }
+notes = [
+  # Inspired by Fantasie-Impromptu (Op. 66): glittering chromatic-inflected 16th-note run
+  { offset = 0,    duration = 120, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 94 },
+  { offset = 120,  duration = 120, pitch = { kind = "scale_degree", degree = 3, accidental = 1 }, octave_offset = 1, velocity = 90 },
+  { offset = 240,  duration = 120, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 96 },
+  { offset = 360,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 98 },
+  { offset = 480,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 102 },
+  { offset = 600,  duration = 120, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 104 },
+  { offset = 720,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 98 },
+  { offset = 840,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 100 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 94 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 92 },
+]
+
+[[fragments]]
+id = "chop_poetic_cadence"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.14, density = 0.16, dissonance = 0.10, register = 0.38 }
+allow_tail_glue = false
+notes = [
+  { offset = 0,   duration = 240,  pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 70 },
+  { offset = 240, duration = 240,  pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 66 },
+  { offset = 480, duration = 1440, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 64 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT SNIPPETS (Raindrop Pedal, Nocturne LH Sway, Impromptu Wave)
+# ============================================================================
+
+[[fragments]]
+id = "chop_raindrop_pulse"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.34, density = 0.56, dissonance = 0.14, register = 0.44 }
+notes = [
+  # Raindrop Prelude (Op. 28 No. 15) gentle repeated inner-voice pedal
+  { offset = 0,    duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 52 },
+  { offset = 240,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 48 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 54 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 48 },
+  { offset = 960,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 54 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 48 },
+  { offset = 1440, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 52 },
+  { offset = 1680, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 48 },
+]
+
+[[fragments]]
+id = "chop_nocturne_lh_sway"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.26, density = 0.34, dissonance = 0.16, register = 0.48 }
+notes = [
+  # Classic Chopin Nocturne LH bass-chord-chord sway
+  { offset = 240,  duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 240,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 54 },
+  { offset = 480,  duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 58 },
+  { offset = 480,  duration = 440, pitch = { kind = "chord_tone", index = 3 }, velocity = 56 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 54 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 58 },
+]
+
+[[fragments]]
+id = "chop_impromptu_lh_wave"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.88, density = 0.90, dissonance = 0.28, register = 0.62 }
+notes = [
+  # Wide sweeping Chopin left-hand arpeggio wave
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 72 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 68 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 74 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 4 }, velocity = 76 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 72 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 68 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 72 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 68 },
+]
+
+# ============================================================================
+# BASS SNIPPETS (Deep Nocturne Roots & Revolutionary Sweeps)
+# ============================================================================
+
+[[fragments]]
+id = "chop_nocturne_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.20, density = 0.20, dissonance = 0.08, register = 0.30 }
+notes = [
+  { offset = 0,   duration = 920, pitch = { kind = "chord_tone", index = 0 }, velocity = 74 },
+  { offset = 960, duration = 920, pitch = { kind = "chord_tone", index = 0 }, velocity = 70 },
+]
+
+[[fragments]]
+id = "chop_revolutionary_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.90, density = 0.88, dissonance = 0.30, register = 0.52 }
+notes = [
+  # Revolutionary Etude (Op. 10 No. 12) stormy left-hand cascade
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 92 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 86 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 90 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 86 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 88 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 90 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 88 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 86 },
+]

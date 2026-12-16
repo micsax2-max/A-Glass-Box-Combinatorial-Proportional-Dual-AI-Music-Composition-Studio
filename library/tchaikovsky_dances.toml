@@ -1,0 +1,184 @@
+# Pyotr Ilyich Tchaikovsky Ballet & Dance DNA Library (Public Domain, 1875-1893)
+# Interval-relative snippets adapted from The Nutcracker (Sugar Plum Fairy, Waltz of the Flowers,
+# March, Trepak), Swan Lake, and Sleeping Beauty Waltz.
+# Timing: PPQN = 480 (works seamlessly in 3/4 Waltz = 1440 ticks AND 4/4 March/Trepak = 1920 ticks!)
+
+# ============================================================================
+# MELODY SNIPPETS (Sugar Plum, Waltz of the Flowers, Swan Lake, March, Trepak)
+# ============================================================================
+
+[[fragments]]
+id = "tchai_sugar_plum"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.42, density = 0.56, dissonance = 0.35, register = 0.72 }
+notes = [
+  # Inspired by Dance of the Sugar Plum Fairy (Nutcracker): delicate celesta tiptoe
+  { offset = 240,  duration = 160, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 78 },
+  { offset = 480,  duration = 160, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 76 },
+  { offset = 720,  duration = 200, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 82 },
+  { offset = 960,  duration = 200, pitch = { kind = "scale_degree", degree = 3, accidental = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 1200, duration = 200, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 1440, duration = 420, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 78 },
+]
+
+[[fragments]]
+id = "tchai_waltz_flowers"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.36, density = 0.38, dissonance = 0.14, register = 0.62 }
+notes = [
+  # Inspired by Waltz of the Flowers (Nutcracker): soaring imperial waltz arch
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 84 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 86 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 90 },
+  { offset = 1440, duration = 460, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 86 },
+]
+
+[[fragments]]
+id = "tchai_swan_lake"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.50, density = 0.48, dissonance = 0.28, register = 0.66 }
+notes = [
+  # Inspired by Swan Lake (Op. 20): poignant dramatic ballet theme
+  { offset = 0,    duration = 700, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 220, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 86 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 90 },
+]
+
+[[fragments]]
+id = "tchai_sleeping_beauty"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.26, density = 0.28, dissonance = 0.12, register = 0.54 }
+notes = [
+  # Inspired by Sleeping Beauty Waltz (Op. 66): graceful ballroom sweep
+  { offset = 0,    duration = 920, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 76 },
+]
+
+[[fragments]]
+id = "tchai_toy_march"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Dominant"]
+tension = { overall = 0.68, density = 0.66, dissonance = 0.22, register = 0.70 }
+notes = [
+  # Inspired by March of the Toy Soldiers (Nutcracker): crisp dotted brass fanfare
+  { offset = 0,    duration = 340, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 92 },
+  { offset = 360,  duration = 110, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 90 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 960,  duration = 220, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 90 },
+  { offset = 1200, duration = 220, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 88 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+]
+
+[[fragments]]
+id = "tchai_trepak_climax"
+role = "Melody"
+length = 1920
+functions = ["Dominant", "Predominant"]
+tension = { overall = 0.94, density = 0.94, dissonance = 0.42, register = 0.90 }
+notes = [
+  # Inspired by Russian Dance / Trepak (Nutcracker): fiery Slavic 16th-note dance burst
+  { offset = 0,    duration = 120, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 98 },
+  { offset = 120,  duration = 120, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 94 },
+  { offset = 240,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 98 },
+  { offset = 360,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 102 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 106 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 98 },
+  { offset = 960,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 102 },
+  { offset = 1080, duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 96 },
+  { offset = 1200, duration = 220, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 98 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 104 },
+]
+
+[[fragments]]
+id = "tchai_ballet_cadence"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.18, density = 0.20, dissonance = 0.08, register = 0.46 }
+allow_tail_glue = false
+notes = [
+  { offset = 0,   duration = 460,  pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 480, duration = 1400, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 90 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT SNIPPETS (Waltz Oom-Pah-Pah & Ballet Pizzicato)
+# ============================================================================
+
+[[fragments]]
+id = "tchai_waltz_oompah"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.36, density = 0.44, dissonance = 0.12, register = 0.48 }
+notes = [
+  # Classic imperial waltz off-beat chords (beats 2 & 3 in 3/4, plus beat 4 in 4/4)
+  { offset = 480,  duration = 320, pitch = { kind = "chord_tone", index = 0 }, velocity = 66 },
+  { offset = 480,  duration = 320, pitch = { kind = "chord_tone", index = 1 }, velocity = 64 },
+  { offset = 480,  duration = 320, pitch = { kind = "chord_tone", index = 2 }, velocity = 64 },
+  { offset = 960,  duration = 320, pitch = { kind = "chord_tone", index = 0 }, velocity = 62 },
+  { offset = 960,  duration = 320, pitch = { kind = "chord_tone", index = 1 }, velocity = 60 },
+  { offset = 960,  duration = 320, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 1440, duration = 320, pitch = { kind = "chord_tone", index = 1 }, velocity = 64 },
+  { offset = 1440, duration = 320, pitch = { kind = "chord_tone", index = 2 }, velocity = 64 },
+]
+
+[[fragments]]
+id = "tchai_pizz_dance"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.72, density = 0.76, dissonance = 0.18, register = 0.58 }
+notes = [
+  # Sparkling ballet pizzicato bounce
+  { offset = 240,  duration = 160, pitch = { kind = "chord_tone", index = 1 }, velocity = 72 },
+  { offset = 480,  duration = 160, pitch = { kind = "chord_tone", index = 2 }, velocity = 76 },
+  { offset = 720,  duration = 160, pitch = { kind = "chord_tone", index = 1 }, velocity = 70 },
+  { offset = 960,  duration = 160, pitch = { kind = "chord_tone", index = 2 }, velocity = 78 },
+  { offset = 1200, duration = 160, pitch = { kind = "chord_tone", index = 3 }, velocity = 74 },
+  { offset = 1440, duration = 160, pitch = { kind = "chord_tone", index = 2 }, velocity = 76 },
+  { offset = 1680, duration = 160, pitch = { kind = "chord_tone", index = 1 }, velocity = 72 },
+]
+
+# ============================================================================
+# BASS SNIPPETS (Waltz Downbeat & Trepak Stomp)
+# ============================================================================
+
+[[fragments]]
+id = "tchai_waltz_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.24, density = 0.22, dissonance = 0.08, register = 0.30 }
+notes = [
+  # Strong ballroom waltz downbeat root
+  { offset = 0,    duration = 440, pitch = { kind = "chord_tone", index = 0 }, velocity = 86 },
+  { offset = 1440, duration = 420, pitch = { kind = "chord_tone", index = 2 }, velocity = 76 },
+]
+
+[[fragments]]
+id = "tchai_trepak_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.86, density = 0.78, dissonance = 0.16, register = 0.46 }
+notes = [
+  # Energetic Russian dance alternating root-fifth stomp
+  { offset = 0,    duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 94 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 88 },
+  { offset = 960,  duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 94 },
+  { offset = 1440, duration = 220, pitch = { kind = "chord_tone", index = 2 }, velocity = 90 },
+]

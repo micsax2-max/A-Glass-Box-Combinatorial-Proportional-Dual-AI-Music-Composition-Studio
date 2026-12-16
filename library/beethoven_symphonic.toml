@@ -1,0 +1,203 @@
+# Ludwig van Beethoven Symphonic DNA Library (Public Domain, 1795-1824)
+# Interval-relative snippets adapted from Symphonies No. 3, 5, 7, 9,
+# Moonlight & Pathetique Sonatas, and Fur Elise.
+# Timing: PPQN = 480 (quarter = 480, eighth = 240, sixteenth = 120, 4/4 bar = 1920)
+
+# ============================================================================
+# MELODY SNIPPETS (Fate Motif, Ode to Joy, Pathetique, Fur Elise, Eroica)
+# ============================================================================
+
+[[fragments]]
+id = "beet_sym5_fate"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Dominant"]
+tension = { overall = 0.84, density = 0.68, dissonance = 0.40, register = 0.65 }
+notes = [
+  # Iconic Symphony No. 5 (Op. 67) short-short-short-LONG motif
+  { offset = 240,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 98 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 100 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 104 },
+  { offset = 960,  duration = 920, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 108 },
+]
+
+[[fragments]]
+id = "beet_sym9_joy"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.44, density = 0.48, dissonance = 0.12, register = 0.56 }
+notes = [
+  # Symphony No. 9 (Op. 125) Ode to Joy stepwise hymn
+  { offset = 0,    duration = 460, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 480,  duration = 460, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 960,  duration = 460, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 1440, duration = 460, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 90 },
+]
+
+[[fragments]]
+id = "beet_pathetique_adagio"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.24, density = 0.28, dissonance = 0.18, register = 0.46 }
+notes = [
+  # Pathetique Sonata (Op. 13) 2nd Mvt noble cantabile arch
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 72 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 76 },
+]
+
+[[fragments]]
+id = "beet_fur_elise"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Dominant"]
+tension = { overall = 0.52, density = 0.64, dissonance = 0.45, register = 0.62 }
+notes = [
+  # Fur Elise (WoO 59) chromatic neighbor oscillation
+  { offset = 0,    duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 80 },
+  { offset = 240,  duration = 240, pitch = { kind = "scale_degree", degree = 3, accidental = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 80 },
+  { offset = 720,  duration = 240, pitch = { kind = "scale_degree", degree = 3, accidental = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 4 }, octave_offset = 1, velocity = 82 },
+  { offset = 1200, duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 240, pitch = { kind = "scale_degree", degree = 3 }, octave_offset = 1, velocity = 80 },
+  { offset = 1680, duration = 240, pitch = { kind = "scale_degree", degree = 2 }, octave_offset = 1, velocity = 78 },
+]
+
+[[fragments]]
+id = "beet_sym7_allegretto"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.58, density = 0.56, dissonance = 0.25, register = 0.58 }
+notes = [
+  # Symphony No. 7 (Op. 92) 2nd Mvt hypnotic dactylic march
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 84 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+]
+
+[[fragments]]
+id = "beet_eroica_fanfare"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.80, density = 0.62, dissonance = 0.22, register = 0.84 }
+notes = [
+  # Symphony No. 3 Eroica (Op. 55) heroic brass-like triadic call
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 96 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 94 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 98 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 104 },
+]
+
+[[fragments]]
+id = "beet_appassionata_storm"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.96, density = 0.94, dissonance = 0.78, register = 0.92 }
+notes = [
+  # Appassionata (Op. 57) stormy ff dominant arpeggio & sfz peak
+  { offset = 0,    duration = 120, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 98 },
+  { offset = 120,  duration = 120, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 96 },
+  { offset = 240,  duration = 120, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 100 },
+  { offset = 360,  duration = 120, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 104 },
+  { offset = 480,  duration = 480, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 110 },
+  { offset = 960,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 102 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 100 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 98 },
+  { offset = 1680, duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 104 },
+]
+
+[[fragments]]
+id = "beet_heroic_cadence"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.20, density = 0.22, dissonance = 0.08, register = 0.44 }
+allow_tail_glue = false
+notes = [
+  { offset = 0,   duration = 460,  pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 90 },
+  { offset = 480, duration = 1400, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 94 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT SNIPPETS (Moonlight Broken Chords & Symphonic String Tremolo)
+# ============================================================================
+
+[[fragments]]
+id = "beet_moonlight_ostinato"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.42, density = 0.64, dissonance = 0.16, register = 0.48 }
+notes = [
+  # Moonlight Sonata (Op. 27 No. 2) hypnotic broken-chord wave
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 58 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 58 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+]
+
+[[fragments]]
+id = "beet_sym_string_drive"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.90, density = 0.92, dissonance = 0.25, register = 0.65 }
+notes = [
+  # Classic Beethoven symphonic pulsing eighth-note string chords
+  { offset = 0,    duration = 210, pitch = { kind = "chord_tone", index = 0 }, velocity = 82 },
+  { offset = 0,    duration = 210, pitch = { kind = "chord_tone", index = 2 }, velocity = 80 },
+  { offset = 240,  duration = 210, pitch = { kind = "chord_tone", index = 1 }, velocity = 74 },
+  { offset = 480,  duration = 210, pitch = { kind = "chord_tone", index = 0 }, velocity = 80 },
+  { offset = 480,  duration = 210, pitch = { kind = "chord_tone", index = 2 }, velocity = 78 },
+  { offset = 720,  duration = 210, pitch = { kind = "chord_tone", index = 1 }, velocity = 74 },
+  { offset = 960,  duration = 210, pitch = { kind = "chord_tone", index = 0 }, velocity = 84 },
+  { offset = 960,  duration = 210, pitch = { kind = "chord_tone", index = 2 }, velocity = 82 },
+  { offset = 1200, duration = 210, pitch = { kind = "chord_tone", index = 1 }, velocity = 76 },
+  { offset = 1440, duration = 210, pitch = { kind = "chord_tone", index = 2 }, velocity = 84 },
+  { offset = 1680, duration = 210, pitch = { kind = "chord_tone", index = 1 }, velocity = 78 },
+]
+
+# ============================================================================
+# BASS SNIPPETS (Timpani Heroic Pulse & Symphonic Cello/Contrabass)
+# ============================================================================
+
+[[fragments]]
+id = "beet_timpani_heroic"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.86, density = 0.72, dissonance = 0.15, register = 0.45 }
+notes = [
+  # Dramatic timpani-style tonic/dominant orchestral pulse
+  { offset = 0,    duration = 440, pitch = { kind = "chord_tone", index = 0 }, velocity = 96 },
+  { offset = 480,  duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 84 },
+  { offset = 720,  duration = 220, pitch = { kind = "chord_tone", index = 0 }, velocity = 88 },
+  { offset = 960,  duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 94 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 0 }, velocity = 98 },
+]
+
+[[fragments]]
+id = "beet_allegretto_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.34, density = 0.35, dissonance = 0.10, register = 0.34 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 80 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 74 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 74 },
+  { offset = 960,  duration = 920, pitch = { kind = "chord_tone", index = 2 }, velocity = 78 },
+]

@@ -1,0 +1,172 @@
+# Giacomo Puccini Italian Opera DNA Library (Public Domain, 1893-1926)
+# Interval-relative snippets adapted from Turandot (Nessun Dorma), Gianni Schicchi
+# (O mio babbino caro), Madama Butterfly (Un bel di, Humming Chorus), La Boheme, and Tosca.
+# Timing: PPQN = 480 (quarter = 480, eighth = 240, sixteenth = 120, 4/4 bar = 1920)
+
+# ============================================================================
+# MELODY SNIPPETS (Nessun Dorma, Babbino Caro, Un bel di, Boheme, Tosca)
+# ============================================================================
+
+[[fragments]]
+id = "puc_nessun_dorma"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.62, density = 0.42, dissonance = 0.24, register = 0.76 }
+notes = [
+  # Inspired by Nessun Dorma (Turandot): broad heroic tenor arch
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 86 },
+  { offset = 480,  duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 88 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 92 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 98 },
+  { offset = 1440, duration = 480, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 94 },
+]
+
+[[fragments]]
+id = "puc_vincero_climax"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.98, density = 0.68, dissonance = 0.56, register = 0.98 }
+notes = [
+  # Inspired by Turandot 'Vincero!' towering operatic climax hold
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 100 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 104 },
+  { offset = 480,  duration = 960, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 112 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 104 },
+]
+
+[[fragments]]
+id = "puc_babbino_caro"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.34, density = 0.36, dissonance = 0.16, register = 0.64 }
+notes = [
+  # Inspired by O mio babbino caro (Gianni Schicchi): tender soprano leap & sigh
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 74 },
+  { offset = 240,  duration = 720, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 86 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 1440, duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 1680, duration = 240, pitch = { kind = "scale_degree", degree = 1 }, octave_offset = 1, velocity = 72 },
+]
+
+[[fragments]]
+id = "puc_un_bel_di"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.48, density = 0.34, dissonance = 0.28, register = 0.72 }
+notes = [
+  # Inspired by Un bel di (Madama Butterfly): luminous floating soprano phrase
+  { offset = 0,    duration = 960, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 960,  duration = 240, pitch = { kind = "scale_degree", degree = 5 }, octave_offset = 1, velocity = 88 },
+  { offset = 1200, duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 78 },
+]
+
+[[fragments]]
+id = "puc_vissi_darte"
+role = "Melody"
+length = 1920
+functions = ["Predominant", "Dominant"]
+tension = { overall = 0.72, density = 0.46, dissonance = 0.58, register = 0.78 }
+notes = [
+  # Inspired by Vissi d'arte (Tosca): aching tragic appoggiatura descent
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 92 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 88 },
+  { offset = 960,  duration = 480, pitch = { kind = "scale_degree", degree = 3, accidental = 1 }, octave_offset = 1, velocity = 90 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 84 },
+]
+
+[[fragments]]
+id = "puc_boheme_aria"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant"]
+tension = { overall = 0.54, density = 0.56, dissonance = 0.30, register = 0.66 }
+notes = [
+  # Inspired by Che gelida manina (La Boheme): blossoming conversational cantabile
+  { offset = 0,    duration = 240, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 78 },
+  { offset = 240,  duration = 240, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 80 },
+  { offset = 480,  duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 92 },
+  { offset = 1440, duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+]
+
+[[fragments]]
+id = "puc_humming_chorus"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Cadential"]
+tension = { overall = 0.18, density = 0.16, dissonance = 0.10, register = 0.44 }
+allow_tail_glue = false
+notes = [
+  # Inspired by Humming Chorus (Madama Butterfly): serene nocturnal legato
+  { offset = 0,   duration = 960, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 66 },
+  { offset = 960, duration = 920, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 62 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT SNIPPETS (Verismo Pulsing Strings & Operatic Harp)
+# ============================================================================
+
+[[fragments]]
+id = "puc_verismo_strings"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.62, density = 0.76, dissonance = 0.24, register = 0.56 }
+notes = [
+  # Warm repeated Puccini orchestral string pulsation
+  { offset = 0,    duration = 440, pitch = { kind = "chord_tone", index = 0 }, velocity = 68 },
+  { offset = 0,    duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 66 },
+  { offset = 480,  duration = 440, pitch = { kind = "chord_tone", index = 1 }, velocity = 70 },
+  { offset = 480,  duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 68 },
+  { offset = 960,  duration = 440, pitch = { kind = "chord_tone", index = 0 }, velocity = 72 },
+  { offset = 960,  duration = 440, pitch = { kind = "chord_tone", index = 3 }, velocity = 70 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 1 }, velocity = 74 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 2 }, velocity = 72 },
+]
+
+[[fragments]]
+id = "puc_opera_harp"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.28, density = 0.44, dissonance = 0.14, register = 0.50 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 58 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, velocity = 56 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 60 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 3 }, velocity = 58 },
+]
+
+# ============================================================================
+# BASS SNIPPETS (Operatic Cello Swell & Dramatic Brass/Bass Surge)
+# ============================================================================
+
+[[fragments]]
+id = "puc_cello_swell"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.24, density = 0.20, dissonance = 0.10, register = 0.34 }
+notes = [
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 0 }, velocity = 76 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 2 }, velocity = 72 },
+]
+
+[[fragments]]
+id = "puc_tutti_climax_bass"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.92, density = 0.68, dissonance = 0.22, register = 0.50 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 98 },
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 92 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 94 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 100 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 1 }, velocity = 96 },
+]

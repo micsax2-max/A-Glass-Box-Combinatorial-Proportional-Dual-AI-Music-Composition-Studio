@@ -1,0 +1,215 @@
+# Jazz & Modal DNA Library
+# Syncopated melodies targeting 7ths/9ths, shell-chord comping, and walking jazz bass.
+# Timing: PPQN = 480 (swing feel approximated via triplet-offset eighths: 320 + 160 = 480)
+
+# ============================================================================
+# MELODY FRAGMENTS (Cool Modal & Bebop-Inflected Lines)
+# ============================================================================
+
+[[fragments]]
+id = "jaz_mel_tonic_cool_01"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.24, density = 0.25, dissonance = 0.30, register = 0.45 }
+notes = [
+  { offset = 0,    duration = 720, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+  { offset = 800,  duration = 640, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 80 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 74 },
+]
+
+[[fragments]]
+id = "jaz_mel_tonic_swing_02"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.56, density = 0.55, dissonance = 0.48, register = 0.62 }
+notes = [
+  { offset = 0,    duration = 300, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 84 },
+  { offset = 320,  duration = 150, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 76 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 1280, duration = 150, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 86 },
+]
+
+[[fragments]]
+id = "jaz_mel_tonic_bop_03"
+role = "Melody"
+length = 1920
+functions = ["Tonic"]
+tension = { overall = 0.86, density = 0.84, dissonance = 0.65, register = 0.82 }
+notes = [
+  { offset = 0,    duration = 300, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 90 },
+  { offset = 320,  duration = 150, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+  { offset = 480,  duration = 300, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 92 },
+  { offset = 800,  duration = 150, pitch = { kind = "scale_degree", degree = 8 }, octave_offset = 1, velocity = 86 },
+  { offset = 960,  duration = 300, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 94 },
+  { offset = 1280, duration = 150, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 86 },
+  { offset = 1440, duration = 300, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 90 },
+  { offset = 1760, duration = 150, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 84 },
+]
+
+[[fragments]]
+id = "jaz_mel_predom_lyrical_01"
+role = "Melody"
+length = 1920
+functions = ["Predominant"]
+tension = { overall = 0.36, density = 0.34, dissonance = 0.42, register = 0.50 }
+notes = [
+  { offset = 320,  duration = 600, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 80 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 78 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+]
+
+[[fragments]]
+id = "jaz_mel_predom_climb_02"
+role = "Melody"
+length = 1920
+functions = ["Predominant"]
+tension = { overall = 0.78, density = 0.75, dissonance = 0.62, register = 0.76 }
+notes = [
+  { offset = 0,    duration = 300, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 88 },
+  { offset = 320,  duration = 150, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 82 },
+  { offset = 480,  duration = 300, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 90 },
+  { offset = 800,  duration = 150, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 94 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 88 },
+]
+
+[[fragments]]
+id = "jaz_mel_dom_blue_01"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.52, density = 0.50, dissonance = 0.65, register = 0.58 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 480,  duration = 300, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 82 },
+  { offset = 800,  duration = 620, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 88 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 84 },
+]
+
+[[fragments]]
+id = "jaz_mel_dom_altered_02"
+role = "Melody"
+length = 1920
+functions = ["Dominant"]
+tension = { overall = 0.94, density = 0.88, dissonance = 0.88, register = 0.88 }
+notes = [
+  { offset = 0,    duration = 300, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 96 },
+  { offset = 320,  duration = 150, pitch = { kind = "scale_degree", degree = 5, accidental = -1 }, octave_offset = 1, velocity = 90 },
+  { offset = 480,  duration = 300, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 94 },
+  { offset = 800,  duration = 150, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 92 },
+  { offset = 960,  duration = 300, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 98 },
+  { offset = 1280, duration = 150, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 90 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 94 },
+]
+
+[[fragments]]
+id = "jaz_mel_cadence_01"
+role = "Melody"
+length = 1920
+functions = ["Cadential", "Tonic"]
+tension = { overall = 0.18, density = 0.18, dissonance = 0.20, register = 0.42 }
+allow_tail_glue = false
+notes = [
+  { offset = 0,   duration = 320,  pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 78 },
+  { offset = 320, duration = 1540, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 76 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT FRAGMENTS (Syncopated Shell & 7th Comping)
+# ============================================================================
+
+[[fragments]]
+id = "jaz_acc_shell_calm_01"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.22, density = 0.20, dissonance = 0.35, register = 0.45 }
+notes = [
+  { offset = 0, duration = 1440, pitch = { kind = "chord_tone", index = 1 }, velocity = 60 },
+  { offset = 0, duration = 1440, pitch = { kind = "chord_tone", index = 3 }, velocity = 58 },
+]
+
+[[fragments]]
+id = "jaz_acc_comp_charleston_02"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.58, density = 0.55, dissonance = 0.45, register = 0.55 }
+notes = [
+  { offset = 0,   duration = 440, pitch = { kind = "chord_tone", index = 1 }, velocity = 68 },
+  { offset = 0,   duration = 440, pitch = { kind = "chord_tone", index = 3 }, velocity = 66 },
+  { offset = 800, duration = 640, pitch = { kind = "chord_tone", index = 1 }, velocity = 66 },
+  { offset = 800, duration = 640, pitch = { kind = "chord_tone", index = 2 }, velocity = 64 },
+  { offset = 800, duration = 640, pitch = { kind = "chord_tone", index = 3 }, velocity = 66 },
+]
+
+[[fragments]]
+id = "jaz_acc_comp_active_03"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.86, density = 0.80, dissonance = 0.55, register = 0.65 }
+notes = [
+  { offset = 0,    duration = 280, pitch = { kind = "chord_tone", index = 1 }, velocity = 72 },
+  { offset = 0,    duration = 280, pitch = { kind = "chord_tone", index = 3 }, velocity = 70 },
+  { offset = 800,  duration = 280, pitch = { kind = "chord_tone", index = 1 }, velocity = 74 },
+  { offset = 800,  duration = 280, pitch = { kind = "chord_tone", index = 2 }, velocity = 70 },
+  { offset = 800,  duration = 280, pitch = { kind = "chord_tone", index = 3 }, velocity = 72 },
+  { offset = 1440, duration = 360, pitch = { kind = "chord_tone", index = 1 }, velocity = 76 },
+  { offset = 1440, duration = 360, pitch = { kind = "chord_tone", index = 3 }, velocity = 74 },
+]
+
+# ============================================================================
+# BASS FRAGMENTS (Two-Feel & Walking Jazz Bass)
+# ============================================================================
+
+[[fragments]]
+id = "jaz_bas_twofeel_01"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.25, density = 0.25, dissonance = 0.15, register = 0.35 }
+notes = [
+  { offset = 0,   duration = 920, pitch = { kind = "chord_tone", index = 0 }, velocity = 80 },
+  { offset = 960, duration = 920, pitch = { kind = "chord_tone", index = 2 }, velocity = 76 },
+]
+
+[[fragments]]
+id = "jaz_bas_walking_02"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.65, density = 0.65, dissonance = 0.30, register = 0.48 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 84 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, velocity = 78 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 82 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 3 }, velocity = 80 },
+]
+
+[[fragments]]
+id = "jaz_bas_walking_skip_03"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.88, density = 0.82, dissonance = 0.38, register = 0.55 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 88 },
+  { offset = 480,  duration = 300, pitch = { kind = "chord_tone", index = 2 }, velocity = 82 },
+  { offset = 800,  duration = 150, pitch = { kind = "chord_tone", index = 1 }, velocity = 76 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 3 }, velocity = 86 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 84 },
+]
+
+[[fragments]]
+id = "jaz_bas_cadence_04"
+role = "Bass"
+length = 1920
+functions = ["Cadential"]
+tension = { overall = 0.16, density = 0.12, dissonance = 0.05, register = 0.25 }
+notes = [
+  { offset = 0, duration = 1860, pitch = { kind = "chord_tone", index = 0 }, velocity = 80 },
+]

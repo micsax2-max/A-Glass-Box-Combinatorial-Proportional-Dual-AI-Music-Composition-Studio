@@ -1,0 +1,13 @@
+[package]
+name = "wuerfel-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "wuerfel"
+path = "src/main.rs"
+
+[dependencies]
+wuerfel-engine = { path = "../engine" }
+wuerfel-output = { path = "../output" }
+clap = { version = "4", features = ["derive"] }

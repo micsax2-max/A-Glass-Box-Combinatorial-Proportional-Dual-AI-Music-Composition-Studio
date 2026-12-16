@@ -1,0 +1,149 @@
+# Ambient & Minimalist DNA Library
+# Spacious long tones, gentle pulsing arpeggios, and deep pedal drones.
+# Works especially well in Lydian, Dorian, and Natural Minor modes.
+
+# ============================================================================
+# MELODY FRAGMENTS (Floating Long Tones & Glass/Eno-Style Ripples)
+# ============================================================================
+
+[[fragments]]
+id = "amb_mel_breath_01"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.16, density = 0.10, dissonance = 0.12, register = 0.40 }
+notes = [
+  { offset = 0, duration = 1860, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 66 },
+]
+
+[[fragments]]
+id = "amb_mel_drift_02"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.38, density = 0.25, dissonance = 0.25, register = 0.55 }
+notes = [
+  { offset = 0,   duration = 960, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 70 },
+  { offset = 960, duration = 920, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 72 },
+]
+
+[[fragments]]
+id = "amb_mel_shimmer_03"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.64, density = 0.52, dissonance = 0.35, register = 0.72 }
+notes = [
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 74 },
+  { offset = 480,  duration = 480, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 78 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 1 }, octave_offset = 1, velocity = 74 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 72 },
+]
+
+[[fragments]]
+id = "amb_mel_bloom_04"
+role = "Melody"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.88, density = 0.74, dissonance = 0.45, register = 0.88 }
+notes = [
+  { offset = 0,    duration = 480, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 84 },
+  { offset = 480,  duration = 240, pitch = { kind = "chord_tone", index = 2 }, octave_offset = 1, velocity = 80 },
+  { offset = 720,  duration = 240, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 86 },
+  { offset = 960,  duration = 480, pitch = { kind = "chord_tone", index = 4 }, octave_offset = 1, velocity = 90 },
+  { offset = 1440, duration = 440, pitch = { kind = "chord_tone", index = 3 }, octave_offset = 1, velocity = 82 },
+]
+
+[[fragments]]
+id = "amb_mel_resolve_05"
+role = "Melody"
+length = 1920
+functions = ["Cadential"]
+tension = { overall = 0.12, density = 0.08, dissonance = 0.05, register = 0.35 }
+allow_tail_glue = false
+notes = [
+  { offset = 0, duration = 1880, pitch = { kind = "chord_tone", index = 0 }, octave_offset = 1, velocity = 64 },
+]
+
+# ============================================================================
+# ACCOMPANIMENT FRAGMENTS (Warm Pads & Minimalist Pulse)
+# ============================================================================
+
+[[fragments]]
+id = "amb_acc_pad_01"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.20, density = 0.12, dissonance = 0.15, register = 0.45 }
+notes = [
+  { offset = 0, duration = 1880, pitch = { kind = "chord_tone", index = 0 }, velocity = 52 },
+  { offset = 0, duration = 1880, pitch = { kind = "chord_tone", index = 2 }, velocity = 50 },
+]
+
+[[fragments]]
+id = "amb_acc_ripple_02"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.54, density = 0.50, dissonance = 0.22, register = 0.55 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 58 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 56 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 1 }, velocity = 58 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 3 }, velocity = 60 },
+]
+
+[[fragments]]
+id = "amb_acc_glass_03"
+role = "Accompaniment"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.84, density = 0.78, dissonance = 0.30, register = 0.68 }
+notes = [
+  { offset = 0,    duration = 230, pitch = { kind = "chord_tone", index = 0 }, velocity = 64 },
+  { offset = 240,  duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 60 },
+  { offset = 480,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 64 },
+  { offset = 720,  duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 66 },
+  { offset = 960,  duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 64 },
+  { offset = 1200, duration = 230, pitch = { kind = "chord_tone", index = 1 }, velocity = 60 },
+  { offset = 1440, duration = 230, pitch = { kind = "chord_tone", index = 2 }, velocity = 64 },
+  { offset = 1680, duration = 230, pitch = { kind = "chord_tone", index = 3 }, velocity = 68 },
+]
+
+# ============================================================================
+# BASS FRAGMENTS (Deep Drones & Slow Fifths)
+# ============================================================================
+
+[[fragments]]
+id = "amb_bas_drone_01"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant", "Cadential"]
+tension = { overall = 0.16, density = 0.08, dissonance = 0.05, register = 0.25 }
+notes = [
+  { offset = 0, duration = 1880, pitch = { kind = "chord_tone", index = 0 }, velocity = 66 },
+]
+
+[[fragments]]
+id = "amb_bas_swell_02"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.56, density = 0.30, dissonance = 0.12, register = 0.38 }
+notes = [
+  { offset = 0,   duration = 940, pitch = { kind = "chord_tone", index = 0 }, velocity = 72 },
+  { offset = 960, duration = 940, pitch = { kind = "chord_tone", index = 2 }, velocity = 68 },
+]
+
+[[fragments]]
+id = "amb_bas_pulse_03"
+role = "Bass"
+length = 1920
+functions = ["Tonic", "Predominant", "Dominant"]
+tension = { overall = 0.84, density = 0.58, dissonance = 0.18, register = 0.45 }
+notes = [
+  { offset = 0,    duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 78 },
+  { offset = 480,  duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 74 },
+  { offset = 960,  duration = 460, pitch = { kind = "chord_tone", index = 0 }, velocity = 78 },
+  { offset = 1440, duration = 460, pitch = { kind = "chord_tone", index = 2 }, velocity = 74 },
+]

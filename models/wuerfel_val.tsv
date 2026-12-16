@@ -1,0 +1,400 @@
+bright sunny and playful	{"cmd":"compose","style":"classical","key":"A","mode":"major","time_sig":"4/4","bpm":120,"curve":"golden_ratio","temperature":0.4}
+now try romantic Chopin	{"cmd":"set_style","style":"chopin"}
+variation: energetic variation	{"cmd":"add_variation","kind":"rhythmic_drive"}
+shimmering pastel clouds	{"cmd":"compose","style":"debussy","key":"G","mode":"lydian","time_sig":"3/4","bpm":80,"curve":"golden_ratio","temperature":0.45}
+transpose to Eb Dorian	{"cmd":"set_key","key":"Eb","mode":"dorian"}
+24-bar Beethoven symphonic in 7/8	{"cmd":"compose","style":"beethoven","time_sig":"7/8","bars":24}
+create an inverted variation	{"cmd":"add_variation","kind":"inversion"}
+generate faster rhythmic variation	{"cmd":"add_variation","kind":"rhythmic_drive"}
+add section Chopin in B lydian march time	{"cmd":"add_section","style":"chopin","key":"B","mode":"lydian","time_sig":"2/4"}
+compose a Debussy theme at 100 bpm	{"cmd":"compose","style":"debussy","bpm":100}
+at bar 12 change key to E Mixolydian	{"cmd":"modulate","bar":12,"key":"E","mode":"mixolydian"}
+generate a mixed style in B mixolydian at 168 bpm	{"cmd":"compose","style":"fusion","key":"B","mode":"mixolydian","bpm":168}
+change key to B harmonic min	{"cmd":"set_key","key":"B","mode":"harmonic_minor"}
+use Debussy style	{"cmd":"set_style","style":"debussy"}
+modulate to relative minor at bar 4	{"cmd":"modulate","bar":4,"target":"relative"}
+change meter to compound 6/8	{"cmd":"set_time_sig","time_sig":"6/8"}
+generate a 12-bar baroque Bach in D harmonic minor	{"cmd":"compose","style":"bach","key":"D","mode":"harmonic_minor","bars":12}
+create a Chopin nocturne in D major 4/4 with fibonacci nested	{"cmd":"compose","style":"chopin","key":"D","mode":"major","time_sig":"4/4","curve":"fibonacci"}
+create a 12-bar Maestro piano in B Lydian	{"cmd":"compose","style":"maestro","key":"B","mode":"lydian","bars":12}
+compose a 8-bar ballet waltz section with flat tension	{"cmd":"compose","style":"tchaikovsky","bars":8,"curve":"flat"}
+make a Debussy study in C# natural minor 5/4 at 88 bpm	{"cmd":"compose","style":"debussy","key":"C#","mode":"minor","time_sig":"5/4","bpm":88}
+write a 24-bar jazz section in G natural minor in 3/4 at 138 bpm	{"cmd":"compose","style":"jazz","key":"G","mode":"minor","time_sig":"3/4","bpm":138,"bars":24}
+create a 8-bar Puccini aria in C min 3/4 176 bpm	{"cmd":"compose","style":"puccini","key":"C","mode":"minor","time_sig":"3/4","bpm":176,"bars":8}
+switch to Romantic nocturne	{"cmd":"set_style","style":"romantic"}
+key Eb Dorian	{"cmd":"set_key","key":"Eb","mode":"dorian"}
+create a symphonic Beethoven section in G natural minor at 100 bpm	{"cmd":"compose","style":"beethoven","key":"G","mode":"minor","bpm":100}
+intense passionate drama in B	{"cmd":"compose","style":"beethoven","key":"B","mode":"harmonic_minor","time_sig":"4/4","bpm":138,"curve":"golden_ratio","temperature":0.45}
+make a inverted variation	{"cmd":"add_variation","kind":"inversion"}
+meter 3/4	{"cmd":"set_time_sig","time_sig":"3/4"}
+modulation to subdominant bar 8	{"cmd":"modulate","bar":8,"target":"subdominant"}
+meter 5/4	{"cmd":"set_time_sig","time_sig":"5/4"}
+make a sparse adagio variation	{"cmd":"add_variation","kind":"adagio_sparse"}
+play a concert piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+speed 68 bpm	{"cmd":"set_tempo","bpm":68}
+generate a 24-bar classical piano in Bb harmonic min 7/8 with flat	{"cmd":"compose","style":"maestro","key":"Bb","mode":"harmonic_minor","time_sig":"7/8","bars":24,"curve":"flat"}
+write a 8-bar baroque Bach in C# mixolydian	{"cmd":"compose","style":"bach","key":"C#","mode":"mixolydian","bars":8}
+set key to F# Dorian	{"cmd":"set_key","key":"F#","mode":"dorian"}
+compose a Baroque sequence piece in Bb major with flat	{"cmd":"compose","style":"baroque","key":"Bb","mode":"major","curve":"flat"}
+pivot to E Dorian on bar 4	{"cmd":"modulate","bar":4,"key":"E","mode":"dorian"}
+randomize fragments	{"cmd":"reroll"}
+generate tender slow variation	{"cmd":"add_variation","kind":"adagio_sparse"}
+style Jazz	{"cmd":"set_style","style":"jazz"}
+modulation to relative major bar 16	{"cmd":"modulate","bar":16,"target":"relative"}
+16-bar Bach invention in C dorian	{"cmd":"compose","style":"bach","key":"C","mode":"dorian","bars":16}
+add a contrasting Mozart in C Dorian tempo 108 with flat tension	{"cmd":"add_section","style":"classical","key":"C","mode":"dorian","bpm":108,"curve":"flat"}
+powerful cinematic minor	{"cmd":"compose","style":"beethoven","key":"E","mode":"harmonic_minor","time_sig":"4/4","bpm":120,"curve":"golden_ratio","temperature":0.45}
+ai piano melody	{"cmd":"generate_piano_melody","temperature":0.55}
+add section classical in Bb Mixolydian	{"cmd":"add_section","style":"classical","key":"Bb","mode":"mixolydian"}
+surprise me in Bb	{"cmd":"compose","style":"fusion","key":"Bb","mode":"minor","time_sig":"4/4","bpm":96,"curve":"fibonacci","temperature":0.55}
+generate tender slow variation	{"cmd":"add_variation","kind":"adagio_sparse"}
+try operatic Puccini instead	{"cmd":"set_style","style":"puccini"}
+calm sunrise horizon in Bb	{"cmd":"compose","style":"ambient","key":"Bb","mode":"lydian","time_sig":"4/4","bpm":60,"curve":"flat","temperature":0.4}
+set time signature to 5/4	{"cmd":"set_time_sig","time_sig":"5/4"}
+generate a Bach invention in C# dorian 6/8	{"cmd":"compose","style":"bach","key":"C#","mode":"dorian","time_sig":"6/8"}
+generate parallel mode variation	{"cmd":"add_variation","kind":"parallel_mode"}
+laid back coffeehouse jazz in C	{"cmd":"compose","style":"jazz","key":"C","mode":"dorian","time_sig":"4/4","bpm":88,"curve":"golden_ratio","temperature":0.5}
+add a slow nocturne variation	{"cmd":"add_variation","kind":"adagio_sparse"}
+modulate to relative key at bar 9	{"cmd":"modulate","bar":9,"target":"relative"}
+create a song without words study in C# lydian tempo 100	{"cmd":"compose","style":"mendelssohn","key":"C#","mode":"lydian","bpm":100}
+change key to F# harmonic minor	{"cmd":"set_key","key":"F#","mode":"harmonic_minor"}
+turn this into a baroque fugue	{"cmd":"add_counterpoint","kind":"fugue_3_voice"}
+modulate to chromatic mediant at bar 4	{"cmd":"modulate","bar":4,"target":"chromatic_mediant"}
+change to impressionist Debussy	{"cmd":"set_style","style":"debussy"}
+generate a 8-bar baroque theme in F# natural minor common time tempo 68	{"cmd":"compose","style":"baroque","key":"F#","mode":"minor","time_sig":"4/4","bpm":68,"bars":8}
+give me something creative	{"cmd":"compose","style":"fusion","key":"Eb","mode":"major","time_sig":"3/4","bpm":126,"curve":"fibonacci","temperature":0.55}
+change to baroque	{"cmd":"set_style","style":"baroque"}
+variation: tender slow variation	{"cmd":"add_variation","kind":"adagio_sparse"}
+compose a neural piano tune	{"cmd":"generate_piano_melody","temperature":0.45}
+make a energetic variation	{"cmd":"add_variation","kind":"rhythmic_drive"}
+meter 5/4	{"cmd":"set_time_sig","time_sig":"5/4"}
+write a 8-bar mixed style piece in A harmonic min in 5/4 with golden ratio	{"cmd":"compose","style":"fusion","key":"A","mode":"harmonic_minor","time_sig":"5/4","bars":8,"curve":"golden_ratio"}
+create a mirror canon	{"cmd":"add_counterpoint","kind":"mirror_canon"}
+change chord at bar 2 to degree 2 major	{"cmd":"set_chord","bar":2,"degree":2,"quality":"major"}
+song without words theme in Ab min common time tempo 96	{"cmd":"compose","style":"mendelssohn","key":"Ab","mode":"minor","time_sig":"4/4","bpm":96}
+speed 104 bpm	{"cmd":"set_tempo","bpm":104}
+laid back coffeehouse jazz	{"cmd":"compose","style":"jazz","key":"B","mode":"dorian","time_sig":"4/4","bpm":88,"curve":"golden_ratio","temperature":0.5}
+create a canon at the fifth	{"cmd":"add_counterpoint","kind":"canon_fifth"}
+roll the dice at temperature 0.5	{"cmd":"reroll","temperature":0.5}
+add a new section: Maestro	{"cmd":"add_section","style":"maestro"}
+compose a 16-bar all-styles fusion in G major 2/4 tempo 68	{"cmd":"compose","style":"fusion","key":"G","mode":"major","time_sig":"2/4","bpm":68,"bars":16}
+put a submediant add9 chord on bar 9	{"cmd":"set_chord","bar":9,"degree":6,"quality":"add9"}
+generate a romantic section 4/4	{"cmd":"compose","style":"romantic","time_sig":"4/4"}
+new piano melody	{"cmd":"generate_piano_melody","temperature":0.55}
+create a 16-bar ambient in 6/8 76 bpm	{"cmd":"compose","style":"ambient","time_sig":"6/8","bpm":76,"bars":16}
+key F harmonic min	{"cmd":"set_key","key":"F","mode":"harmonic_minor"}
+try something completely different in G	{"cmd":"compose","style":"maestro","key":"G","mode":"minor","time_sig":"4/4","bpm":96,"curve":"fibonacci","temperature":0.55}
+create an ornamented variation	{"cmd":"add_variation","kind":"ornamented"}
+style romantic	{"cmd":"set_style","style":"romantic"}
+switch tension to flat tension	{"cmd":"set_curve","curve":"flat"}
+add a new section: 16-bar concert piano in C# lydian in 2/4	{"cmd":"add_section","style":"maestro","key":"C#","mode":"lydian","time_sig":"2/4","bars":16}
+new section in Puccini aria in C# harmonic min 80 bpm with even tension	{"cmd":"add_section","style":"puccini","key":"C#","mode":"harmonic_minor","bpm":80,"curve":"flat"}
+new section in 8-bar grand piano in F# maj in 7/8 with golden ratio	{"cmd":"add_section","style":"maestro","key":"F#","mode":"major","time_sig":"7/8","bars":8,"curve":"golden_ratio"}
+intense passionate drama	{"cmd":"compose","style":"beethoven","key":"Bb","mode":"harmonic_minor","time_sig":"4/4","bpm":120,"curve":"golden_ratio","temperature":0.45}
+add section 8-bar Debussy in F dorian in 3/4 with flat tension	{"cmd":"add_section","style":"debussy","key":"F","mode":"dorian","time_sig":"3/4","bars":8,"curve":"flat"}
+new permutation temperature 0.7	{"cmd":"reroll","temperature":0.7}
+compose a 12-bar romantic study in B Mixolydian tempo 56 with even tension	{"cmd":"compose","style":"romantic","key":"B","mode":"mixolydian","bpm":56,"bars":12,"curve":"flat"}
+24-bar Bach in A Mixolydian in 5/4	{"cmd":"compose","style":"bach","key":"A","mode":"mixolydian","time_sig":"5/4","bars":24}
+generate a 8-bar impressionist Debussy in D dorian at 168 bpm with fibonacci nested	{"cmd":"compose","style":"debussy","key":"D","mode":"dorian","bpm":168,"bars":8,"curve":"fibonacci"}
+new section in 16-bar Chopin in B harmonic min in 2/4 at 60 bpm	{"cmd":"add_section","style":"chopin","key":"B","mode":"harmonic_minor","time_sig":"2/4","bpm":60,"bars":16}
+bar 16 chord submediant sus4	{"cmd":"set_chord","bar":16,"degree":6,"quality":"sus4"}
+smoky midnight groove in E	{"cmd":"compose","style":"jazz","key":"E","mode":"dorian","time_sig":"4/4","bpm":104,"curve":"golden_ratio","temperature":0.5}
+create a Mendelssohn song section in E Lydian compound 6/8 tempo 160	{"cmd":"compose","style":"mendelssohn","key":"E","mode":"lydian","time_sig":"6/8","bpm":160}
+change meter to common time	{"cmd":"set_time_sig","time_sig":"4/4"}
+create a 12-bar Chopin theme in Bb Mixolydian march time tempo 88	{"cmd":"compose","style":"chopin","key":"Bb","mode":"mixolydian","time_sig":"2/4","bpm":88,"bars":12}
+make a 24-bar baroque in Eb Mixolydian in 4/4	{"cmd":"compose","style":"baroque","key":"Eb","mode":"mixolydian","time_sig":"4/4","bars":24}
+add a minore/maggiore variation	{"cmd":"add_variation","kind":"parallel_mode"}
+change key to D major	{"cmd":"set_key","key":"D","mode":"major"}
+epic heroic symphony in G	{"cmd":"compose","style":"beethoven","key":"G","mode":"harmonic_minor","time_sig":"4/4","bpm":120,"curve":"golden_ratio","temperature":0.45}
+style Bach	{"cmd":"set_style","style":"bach"}
+variation: rhythmic drive variation	{"cmd":"add_variation","kind":"rhythmic_drive"}
+spacious quiet sanctuary in A	{"cmd":"compose","style":"ambient","key":"A","mode":"lydian","time_sig":"4/4","bpm":60,"curve":"flat","temperature":0.4}
+create an ornamented 16th-note variation	{"cmd":"add_variation","kind":"ornamented"}
+make a Bach invention piece in F# lydian 4/4 with even tension	{"cmd":"compose","style":"bach","key":"F#","mode":"lydian","time_sig":"4/4","curve":"flat"}
+create a canon at the fifth	{"cmd":"add_counterpoint","kind":"canon_fifth"}
+write a 8-bar baroque in Ab min in 5/4 132 bpm with golden ratio	{"cmd":"compose","style":"baroque","key":"Ab","mode":"minor","time_sig":"5/4","bpm":132,"bars":8,"curve":"golden_ratio"}
+duplicate section	{"cmd":"duplicate_section"}
+make a slow nocturne variation	{"cmd":"add_variation","kind":"adagio_sparse"}
+at bar 7 modulate to the chromatic mediant	{"cmd":"modulate","bar":7,"target":"chromatic_mediant"}
+change to romantic	{"cmd":"set_style","style":"romantic"}
+compose a neural piano tune	{"cmd":"generate_piano_melody","temperature":0.55}
+add a inverted augmentation canon	{"cmd":"add_counterpoint","kind":"mirror_canon"}
+bright sunny and playful in Ab	{"cmd":"compose","style":"classical","key":"Ab","mode":"major","time_sig":"4/4","bpm":120,"curve":"golden_ratio","temperature":0.4}
+set tempo to 60 bpm	{"cmd":"set_tempo","bpm":60}
+select section 1	{"cmd":"select_section","index":1}
+write a Romantic nocturne theme in A natural minor 88 bpm	{"cmd":"compose","style":"romantic","key":"A","mode":"minor","bpm":88}
+create an parallel mode variation	{"cmd":"add_variation","kind":"parallel_mode"}
+at bar 10 change key to B Lydian	{"cmd":"modulate","bar":10,"key":"B","mode":"lydian"}
+go to section 2	{"cmd":"select_section","index":2}
+switch to Eb Mixolydian	{"cmd":"set_key","key":"Eb","mode":"mixolydian"}
+play at 144 bpm	{"cmd":"set_tempo","bpm":144}
+modulation to the subdominant bar 13	{"cmd":"modulate","bar":13,"target":"subdominant"}
+create a baroque section in Bb mixolydian common time	{"cmd":"compose","style":"baroque","key":"Bb","mode":"mixolydian","time_sig":"4/4"}
+bright sunny and playful	{"cmd":"compose","style":"classical","key":"D","mode":"major","time_sig":"4/4","bpm":116,"curve":"golden_ratio","temperature":0.4}
+compose a 24-bar Tchaikovsky dance in D lydian 5/4	{"cmd":"compose","style":"tchaikovsky","key":"D","mode":"lydian","time_sig":"5/4","bars":24}
+something dramatic and stormy in G	{"cmd":"compose","style":"beethoven","key":"G","mode":"harmonic_minor","time_sig":"4/4","bpm":138,"curve":"golden_ratio","temperature":0.45}
+24-bar Debussy impression theme in B Lydian in 6/8 at 56 bpm	{"cmd":"compose","style":"debussy","key":"B","mode":"lydian","time_sig":"6/8","bpm":56,"bars":24}
+shift key to subdominant at bar 13	{"cmd":"modulate","bar":13,"target":"subdominant"}
+compose a Chopin in F# lydian 3/4 88 bpm	{"cmd":"compose","style":"chopin","key":"F#","mode":"lydian","time_sig":"3/4","bpm":88}
+add a new section: 8-bar concert piano in G mixolydian tempo 116	{"cmd":"add_section","style":"maestro","key":"G","mode":"mixolydian","bpm":116,"bars":8}
+try Mendelssohn song instead	{"cmd":"set_style","style":"mendelssohn"}
+joyful swirling ballroom dance	{"cmd":"compose","style":"tchaikovsky","key":"C","mode":"major","time_sig":"3/4","bpm":132,"curve":"golden_ratio","temperature":0.45}
+use ambient style	{"cmd":"set_style","style":"ambient"}
+use symphonic Beethoven style	{"cmd":"set_style","style":"beethoven"}
+write a 16-bar ballet waltz in F# minor	{"cmd":"compose","style":"tchaikovsky","key":"F#","mode":"minor","bars":16}
+improvise a concert piano melody	{"cmd":"generate_piano_melody","temperature":0.55}
+variation: upside-down melody variation	{"cmd":"add_variation","kind":"inversion"}
+expressive operatic melody	{"cmd":"compose","style":"puccini","key":"A","mode":"major","time_sig":"4/4","bpm":92,"curve":"golden_ratio","temperature":0.45}
+misty morning in Paris in A	{"cmd":"compose","style":"debussy","key":"A","mode":"lydian","time_sig":"3/4","bpm":76,"curve":"golden_ratio","temperature":0.45}
+ai piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+compose a neural piano tune	{"cmd":"generate_piano_melody","temperature":0.55}
+create a 24-bar Baroque sequence in F# Lydian 7/8 at 64 bpm	{"cmd":"compose","style":"baroque","key":"F#","mode":"lydian","time_sig":"7/8","bpm":64,"bars":24}
+set tempo to 88 bpm	{"cmd":"set_tempo","bpm":88}
+set tension arc to fibonacci nested	{"cmd":"set_curve","curve":"fibonacci"}
+switch style to Romantic nocturne	{"cmd":"set_style","style":"romantic"}
+modulate to chromatic mediant at bar 9	{"cmd":"modulate","bar":9,"target":"chromatic_mediant"}
+sweeping emotional crescendo	{"cmd":"compose","style":"puccini","key":"E","mode":"major","time_sig":"4/4","bpm":76,"curve":"golden_ratio","temperature":0.45}
+compose a 12-bar Beethoven symphonic in F dorian at 68 bpm	{"cmd":"compose","style":"beethoven","key":"F","mode":"dorian","bpm":68,"bars":12}
+write a 8-bar Mendelssohn song in F major in 4/4	{"cmd":"compose","style":"mendelssohn","key":"F","mode":"major","time_sig":"4/4","bars":8}
+shift key to IV at bar 3	{"cmd":"modulate","bar":3,"target":"subdominant"}
+pivot to Bb maj on bar 7	{"cmd":"modulate","bar":7,"key":"Bb","mode":"major"}
+generate 3-voice fifth canon	{"cmd":"add_counterpoint","kind":"canon_fifth"}
+do jazz next	{"cmd":"set_style","style":"jazz"}
+write a 24-bar baroque Bach in E Dorian in 6/8 with fibonacci tension	{"cmd":"compose","style":"bach","key":"E","mode":"dorian","time_sig":"6/8","bars":24,"curve":"fibonacci"}
+make a 16-bar baroque theme in G harmonic minor in 5/4	{"cmd":"compose","style":"baroque","key":"G","mode":"harmonic_minor","time_sig":"5/4","bars":16}
+change to Beethoven	{"cmd":"set_style","style":"beethoven"}
+elegant Viennese parlor in C#	{"cmd":"compose","style":"classical","key":"C#","mode":"major","time_sig":"4/4","bpm":120,"curve":"golden_ratio","temperature":0.4}
+variation: rhythmic drive variation	{"cmd":"add_variation","kind":"rhythmic_drive"}
+put a 2 7 chord on bar 12	{"cmd":"set_chord","bar":12,"degree":2,"quality":"dominant7"}
+try Classical Mozart instead	{"cmd":"set_style","style":"classical"}
+create an inverted variation	{"cmd":"add_variation","kind":"inversion"}
+smoky midnight groove	{"cmd":"compose","style":"jazz","key":"Eb","mode":"dorian","time_sig":"4/4","bpm":112,"curve":"golden_ratio","temperature":0.5}
+laid back coffeehouse jazz in Ab	{"cmd":"compose","style":"jazz","key":"Ab","mode":"dorian","time_sig":"4/4","bpm":104,"curve":"golden_ratio","temperature":0.5}
+use Maestro style	{"cmd":"set_style","style":"maestro"}
+write a romantic in B min 132 bpm	{"cmd":"compose","style":"romantic","key":"B","mode":"minor","bpm":132}
+modulate bar 11 to G dorian	{"cmd":"modulate","bar":11,"key":"G","mode":"dorian"}
+at bar 15 modulate to relative major	{"cmd":"modulate","bar":15,"target":"relative"}
+key G maj	{"cmd":"set_key","key":"G","mode":"major"}
+gentle nostalgic longing in B	{"cmd":"compose","style":"chopin","key":"B","mode":"minor","time_sig":"6/8","bpm":76,"curve":"golden_ratio","temperature":0.4}
+at bar 16 change key to Bb dorian	{"cmd":"modulate","bar":16,"key":"Bb","mode":"dorian"}
+play at 92 bpm	{"cmd":"set_tempo","bpm":92}
+play a concert piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+generate 3-voice fifth canon	{"cmd":"add_counterpoint","kind":"canon_fifth"}
+surprise me	{"cmd":"compose","style":"maestro","key":"Eb","mode":"minor","time_sig":"3/4","bpm":108,"curve":"fibonacci","temperature":0.55}
+generate a 24-bar jazz in Bb mixolydian in 5/4 at 100 bpm	{"cmd":"compose","style":"jazz","key":"Bb","mode":"mixolydian","time_sig":"5/4","bpm":100,"bars":24}
+create a Debussy in Ab dorian 160 bpm	{"cmd":"compose","style":"debussy","key":"Ab","mode":"dorian","bpm":160}
+add a strict canon	{"cmd":"add_counterpoint","kind":"canon_octave"}
+create a 24-bar Chopin piece in D minor in 4/4	{"cmd":"compose","style":"chopin","key":"D","mode":"minor","time_sig":"4/4","bars":24}
+tension curve fibonacci	{"cmd":"set_curve","curve":"fibonacci"}
+make a 24-bar Bach invention in E major	{"cmd":"compose","style":"bach","key":"E","mode":"major","bars":24}
+switch style to Debussy impression	{"cmd":"set_style","style":"debussy"}
+write a 16-bar impressionist Debussy in Eb Mixolydian tempo 88 with even tension	{"cmd":"compose","style":"debussy","key":"Eb","mode":"mixolydian","bpm":88,"bars":16,"curve":"flat"}
+new section in 8-bar classical in C# lydian waltz time tempo 152	{"cmd":"add_section","style":"classical","key":"C#","mode":"lydian","time_sig":"3/4","bpm":152,"bars":8}
+make a Tchaikovsky waltz study in F# min in 3/4 84 bpm	{"cmd":"compose","style":"tchaikovsky","key":"F#","mode":"minor","time_sig":"3/4","bpm":84}
+new piano melody	{"cmd":"generate_piano_melody","temperature":0.55}
+create a Maestro piano in Ab Mixolydian in 6/8 tempo 116	{"cmd":"compose","style":"maestro","key":"Ab","mode":"mixolydian","time_sig":"6/8","bpm":116}
+shift key to bVI at bar 6	{"cmd":"modulate","bar":6,"target":"chromatic_mediant"}
+make a baroque study 7/8 tempo 176 with fibonacci nested	{"cmd":"compose","style":"baroque","time_sig":"7/8","bpm":176,"curve":"fibonacci"}
+write a new piano melody	{"cmd":"generate_piano_melody","temperature":0.45}
+new piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+sweeping emotional crescendo	{"cmd":"compose","style":"puccini","key":"D","mode":"major","time_sig":"4/4","bpm":76,"curve":"golden_ratio","temperature":0.45}
+make a Mozart in F dorian in 5/4	{"cmd":"compose","style":"classical","key":"F","mode":"dorian","time_sig":"5/4"}
+compose a 8-bar mashup in C# mixolydian in 6/8 with phi climax	{"cmd":"compose","style":"fusion","key":"C#","mode":"mixolydian","time_sig":"6/8","bars":8,"curve":"golden_ratio"}
+generate a piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+change composer to romantic	{"cmd":"set_style","style":"romantic"}
+elegant Viennese parlor	{"cmd":"compose","style":"classical","key":"Bb","mode":"major","time_sig":"4/4","bpm":116,"curve":"golden_ratio","temperature":0.4}
+turn this into a mirror canon	{"cmd":"add_counterpoint","kind":"mirror_canon"}
+Maestro in E Lydian at 104 bpm	{"cmd":"compose","style":"maestro","key":"E","mode":"lydian","bpm":104}
+set tempo to 126 bpm	{"cmd":"set_tempo","bpm":126}
+add a new section: Puccini opera in G Dorian common time tempo 92 with flat	{"cmd":"add_section","style":"puccini","key":"G","mode":"dorian","time_sig":"4/4","bpm":92,"curve":"flat"}
+transpose to Ab lydian	{"cmd":"set_key","key":"Ab","mode":"lydian"}
+add section 24-bar impressionist Debussy in A dorian	{"cmd":"add_section","style":"debussy","key":"A","mode":"dorian","bars":24}
+reroll	{"cmd":"reroll"}
+use jazz style	{"cmd":"set_style","style":"jazz"}
+set key to A minor	{"cmd":"set_key","key":"A","mode":"minor"}
+write a 24-bar grand piano in 6/8 tempo 88 with phi climax	{"cmd":"compose","style":"maestro","time_sig":"6/8","bpm":88,"bars":24,"curve":"golden_ratio"}
+modulation to dominant bar 14	{"cmd":"modulate","bar":14,"target":"dominant"}
+style concert piano	{"cmd":"set_style","style":"maestro"}
+switch tension to flat	{"cmd":"set_curve","curve":"flat"}
+style ambient drift	{"cmd":"set_style","style":"ambient"}
+make a baroque Bach in A min 5/4 tempo 56	{"cmd":"compose","style":"bach","key":"A","mode":"minor","time_sig":"5/4","bpm":56}
+joyful swirling ballroom dance	{"cmd":"compose","style":"tchaikovsky","key":"F","mode":"major","time_sig":"3/4","bpm":126,"curve":"golden_ratio","temperature":0.45}
+switch to Ab harmonic minor	{"cmd":"set_key","key":"Ab","mode":"harmonic_minor"}
+switch style to ambient drift	{"cmd":"set_style","style":"ambient"}
+now try Mendelssohn song	{"cmd":"set_style","style":"mendelssohn"}
+16-bar Puccini aria section in C# lydian in 3/4 68 bpm	{"cmd":"compose","style":"puccini","key":"C#","mode":"lydian","time_sig":"3/4","bpm":68,"bars":16}
+turn this into a fifth canon	{"cmd":"add_counterpoint","kind":"canon_fifth"}
+gentle nostalgic longing	{"cmd":"compose","style":"chopin","key":"Eb","mode":"minor","time_sig":"6/8","bpm":72,"curve":"golden_ratio","temperature":0.4}
+make it sound like mixed style	{"cmd":"set_style","style":"fusion"}
+use fibonacci curve	{"cmd":"set_curve","curve":"fibonacci"}
+modulate bar 7 to Ab major	{"cmd":"modulate","bar":7,"key":"Ab","mode":"major"}
+write a 8-bar Tchaikovsky waltz in F# harmonic min in 3/4 116 bpm	{"cmd":"compose","style":"tchaikovsky","key":"F#","mode":"harmonic_minor","time_sig":"3/4","bpm":116,"bars":8}
+write a 12-bar jazz theme in G harmonic minor at 76 bpm	{"cmd":"compose","style":"jazz","key":"G","mode":"harmonic_minor","bpm":76,"bars":12}
+write a new piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+add a mirror and augmentation canon	{"cmd":"add_counterpoint","kind":"mirror_canon"}
+add a fugue with stretto	{"cmd":"add_counterpoint","kind":"fugue_3_voice"}
+play a concert piano melody	{"cmd":"generate_piano_melody","temperature":0.55}
+create a singing piano melody	{"cmd":"generate_piano_melody","temperature":0.45}
+make a tender slow variation	{"cmd":"add_variation","kind":"adagio_sparse"}
+Chopin in B major 3/4 at 120 bpm	{"cmd":"compose","style":"chopin","key":"B","mode":"major","time_sig":"3/4","bpm":120}
+shift key to IV at bar 4	{"cmd":"modulate","bar":4,"target":"subdominant"}
+now try fusion	{"cmd":"set_style","style":"fusion"}
+make a 24-bar Classical Mozart theme in A mixolydian 3/4 126 bpm	{"cmd":"compose","style":"classical","key":"A","mode":"mixolydian","time_sig":"3/4","bpm":126,"bars":24}
+at bar 10 change key to C harmonic min	{"cmd":"modulate","bar":10,"key":"C","mode":"harmonic_minor"}
+randomize fragments	{"cmd":"reroll"}
+joyful swirling ballroom dance in E	{"cmd":"compose","style":"tchaikovsky","key":"E","mode":"major","time_sig":"3/4","bpm":120,"curve":"golden_ratio","temperature":0.45}
+write a 12-bar grand piano in C# harmonic minor 4/4 at 100 bpm	{"cmd":"compose","style":"maestro","key":"C#","mode":"harmonic_minor","time_sig":"4/4","bpm":100,"bars":12}
+style ambient drift	{"cmd":"set_style","style":"ambient"}
+turn this into a three-voice fugue	{"cmd":"add_counterpoint","kind":"fugue_3_voice"}
+compose a 24-bar Puccini aria in B lydian in 3/4	{"cmd":"compose","style":"puccini","key":"B","mode":"lydian","time_sig":"3/4","bars":24}
+modulate to F# harmonic min at bar 6	{"cmd":"modulate","bar":6,"key":"F#","mode":"harmonic_minor"}
+add a contrasting Bach invention in C major at 92 bpm	{"cmd":"add_section","style":"bach","key":"C","mode":"major","bpm":92}
+intricate cathedral counterpoint in E	{"cmd":"compose","style":"bach","key":"E","mode":"harmonic_minor","time_sig":"4/4","bpm":108,"curve":"fibonacci","temperature":0.35}
+generate a 24-bar Bach theme in E harmonic min at 120 bpm	{"cmd":"compose","style":"bach","key":"E","mode":"harmonic_minor","bpm":120,"bars":24}
+append a 16-bar Baroque sequence in Eb minor 5/4 with golden ratio	{"cmd":"add_section","style":"baroque","key":"Eb","mode":"minor","time_sig":"5/4","bars":16,"curve":"golden_ratio"}
+generate a Ambient in D maj march time	{"cmd":"compose","style":"ambient","key":"D","mode":"major","time_sig":"2/4"}
+baroque Bach in C Dorian common time	{"cmd":"compose","style":"bach","key":"C","mode":"dorian","time_sig":"4/4"}
+flowing harpsichord weave	{"cmd":"compose","style":"bach","key":"C","mode":"harmonic_minor","time_sig":"4/4","bpm":104,"curve":"fibonacci","temperature":0.35}
+lighthearted mozart charm in Bb	{"cmd":"compose","style":"classical","key":"Bb","mode":"major","time_sig":"4/4","bpm":126,"curve":"golden_ratio","temperature":0.4}
+compose a Debussy section in C# lydian in 3/4 with flat tension	{"cmd":"compose","style":"debussy","key":"C#","mode":"lydian","time_sig":"3/4","curve":"flat"}
+key F# Lydian	{"cmd":"set_key","key":"F#","mode":"lydian"}
+festive russian fairy tale in A	{"cmd":"compose","style":"tchaikovsky","key":"A","mode":"major","time_sig":"3/4","bpm":132,"curve":"golden_ratio","temperature":0.45}
+switch to F lydian	{"cmd":"set_key","key":"F","mode":"lydian"}
+pivot to dominant on bar 7	{"cmd":"modulate","bar":7,"target":"dominant"}
+compose a 8-bar Ambient in C dorian	{"cmd":"compose","style":"ambient","key":"C","mode":"dorian","bars":8}
+write a 8-bar grand piano theme in D major at 72 bpm	{"cmd":"compose","style":"maestro","key":"D","mode":"major","bpm":72,"bars":8}
+new section in 24-bar Maestro piano in Eb lydian tempo 80 with flat tension	{"cmd":"add_section","style":"maestro","key":"Eb","mode":"lydian","bpm":80,"bars":24,"curve":"flat"}
+8-bar Haydn in E harmonic minor tempo 72	{"cmd":"compose","style":"classical","key":"E","mode":"harmonic_minor","bpm":72,"bars":8}
+create a singing piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+something unexpected and wild	{"cmd":"compose","style":"fusion","key":"F","mode":"minor","time_sig":"4/4","bpm":126,"curve":"fibonacci","temperature":0.55}
+change meter to in 4/4	{"cmd":"set_time_sig","time_sig":"4/4"}
+pivot to V on bar 2	{"cmd":"modulate","bar":2,"target":"dominant"}
+try ballet waltz instead	{"cmd":"set_style","style":"tchaikovsky"}
+make a romantic in F# maj 120 bpm	{"cmd":"compose","style":"romantic","key":"F#","mode":"major","bpm":120}
+modulate bar 15 to C dorian	{"cmd":"modulate","bar":15,"key":"C","mode":"dorian"}
+compose a 8-bar romantic in F# dorian 84 bpm	{"cmd":"compose","style":"romantic","key":"F#","mode":"dorian","bpm":84,"bars":8}
+style concert piano	{"cmd":"set_style","style":"maestro"}
+create a three-voice fugue	{"cmd":"add_counterpoint","kind":"fugue_3_voice"}
+compose a ambient drift in F# harmonic min 5/4 160 bpm	{"cmd":"compose","style":"ambient","key":"F#","mode":"harmonic_minor","time_sig":"5/4","bpm":160}
+write a Chopin in C# Lydian tempo 104 with fibonacci	{"cmd":"compose","style":"chopin","key":"C#","mode":"lydian","bpm":104,"curve":"fibonacci"}
+set tension arc to fibonacci tension	{"cmd":"set_curve","curve":"fibonacci"}
+make it sound like modal jazz	{"cmd":"set_style","style":"jazz"}
+try something completely different in F#	{"cmd":"compose","style":"fusion","key":"F#","mode":"major","time_sig":"4/4","bpm":108,"curve":"fibonacci","temperature":0.55}
+compose a 24-bar Mozart in D major tempo 160	{"cmd":"compose","style":"classical","key":"D","mode":"major","bpm":160,"bars":24}
+create a Baroque sequence in Eb minor common time	{"cmd":"compose","style":"baroque","key":"Eb","mode":"minor","time_sig":"4/4"}
+make a Mendelssohn song in F# maj in 5/4 at 132 bpm	{"cmd":"compose","style":"mendelssohn","key":"F#","mode":"major","time_sig":"5/4","bpm":132}
+make a Puccini in D dorian in 6/8 tempo 80	{"cmd":"compose","style":"puccini","key":"D","mode":"dorian","time_sig":"6/8","bpm":80}
+append a ballet waltz in F# major tempo 84	{"cmd":"add_section","style":"tchaikovsky","key":"F#","mode":"major","bpm":84}
+expressive operatic melody in E	{"cmd":"compose","style":"puccini","key":"E","mode":"major","time_sig":"4/4","bpm":76,"curve":"golden_ratio","temperature":0.45}
+add a ornamentation	{"cmd":"add_variation","kind":"ornamented"}
+new permutation temperature 0.5	{"cmd":"reroll","temperature":0.5}
+compose a 24-bar modal jazz section in F# minor	{"cmd":"compose","style":"jazz","key":"F#","mode":"minor","bars":24}
+smoky midnight groove in F#	{"cmd":"compose","style":"jazz","key":"F#","mode":"dorian","time_sig":"4/4","bpm":96,"curve":"golden_ratio","temperature":0.5}
+write a jazz in Ab mixolydian compound 6/8 92 bpm	{"cmd":"compose","style":"jazz","key":"Ab","mode":"mixolydian","time_sig":"6/8","bpm":92}
+create a Tchaikovsky in Bb harmonic minor in 2/4 tempo 92	{"cmd":"compose","style":"tchaikovsky","key":"Bb","mode":"harmonic_minor","time_sig":"2/4","bpm":92}
+at bar 7 change key to A Dorian	{"cmd":"modulate","bar":7,"key":"A","mode":"dorian"}
+switch to Ab harmonic minor	{"cmd":"set_key","key":"Ab","mode":"harmonic_minor"}
+improvise a concert piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+add a three-voice fugue	{"cmd":"add_counterpoint","kind":"fugue_3_voice"}
+modulate to C# natural minor at bar 12	{"cmd":"modulate","bar":12,"key":"C#","mode":"minor"}
+change to Mendelssohn	{"cmd":"set_style","style":"mendelssohn"}
+modulation to the subdominant bar 13	{"cmd":"modulate","bar":13,"target":"subdominant"}
+new section in 12-bar Puccini aria march time 92 bpm	{"cmd":"add_section","style":"puccini","time_sig":"2/4","bpm":92,"bars":12}
+elegant Viennese parlor in G	{"cmd":"compose","style":"classical","key":"G","mode":"major","time_sig":"4/4","bpm":126,"curve":"golden_ratio","temperature":0.4}
+creative mashup of everything in A	{"cmd":"compose","style":"fusion","key":"A","mode":"minor","time_sig":"4/4","bpm":96,"curve":"fibonacci","temperature":0.55}
+set time signature to 3/4	{"cmd":"set_time_sig","time_sig":"3/4"}
+change tempo to 56	{"cmd":"set_tempo","bpm":56}
+epic heroic symphony	{"cmd":"compose","style":"beethoven","key":"Eb","mode":"harmonic_minor","time_sig":"4/4","bpm":120,"curve":"golden_ratio","temperature":0.45}
+create a Tchaikovsky dance in A minor 4/4	{"cmd":"compose","style":"tchaikovsky","key":"A","mode":"minor","time_sig":"4/4"}
+cheerful classical minuet	{"cmd":"compose","style":"classical","key":"G","mode":"major","time_sig":"4/4","bpm":112,"curve":"golden_ratio","temperature":0.4}
+switch to section 1	{"cmd":"select_section","index":1}
+switch to Chopin nocturne	{"cmd":"set_style","style":"chopin"}
+transpose to C maj	{"cmd":"set_key","key":"C","mode":"major"}
+change meter to 6/8	{"cmd":"set_time_sig","time_sig":"6/8"}
+generate inverted variation	{"cmd":"add_variation","kind":"inversion"}
+change composer to Puccini aria	{"cmd":"set_style","style":"puccini"}
+now try Mendelssohn song	{"cmd":"set_style","style":"mendelssohn"}
+8-bar symphonic Beethoven in C Mixolydian with fibonacci tension	{"cmd":"compose","style":"beethoven","key":"C","mode":"mixolydian","bars":8,"curve":"fibonacci"}
+create a singing piano melody	{"cmd":"generate_piano_melody","temperature":0.55}
+compose a 24-bar baroque Bach section in E minor march time 104 bpm with fibonacci nested	{"cmd":"compose","style":"bach","key":"E","mode":"minor","time_sig":"2/4","bpm":104,"bars":24,"curve":"fibonacci"}
+compose a classical in F Dorian at 84 bpm with flat	{"cmd":"compose","style":"classical","key":"F","mode":"dorian","bpm":84,"curve":"flat"}
+transpose to G minor	{"cmd":"set_key","key":"G","mode":"minor"}
+tension curve flat tension	{"cmd":"set_curve","curve":"flat"}
+try another permutation	{"cmd":"reroll"}
+make it sound like romantic	{"cmd":"set_style","style":"romantic"}
+use Chopin nocturne style	{"cmd":"set_style","style":"chopin"}
+create a classical piano section in Ab Lydian in 5/4	{"cmd":"compose","style":"maestro","key":"Ab","mode":"lydian","time_sig":"5/4"}
+variation: ornamentation	{"cmd":"add_variation","kind":"ornamented"}
+bittersweet evening song in C#	{"cmd":"compose","style":"chopin","key":"C#","mode":"minor","time_sig":"6/8","bpm":72,"curve":"golden_ratio","temperature":0.4}
+meter 3/4	{"cmd":"set_time_sig","time_sig":"3/4"}
+write a 24-bar all-styles fusion in Eb natural minor 116 bpm with flat tension	{"cmd":"compose","style":"fusion","key":"Eb","mode":"minor","bpm":116,"bars":24,"curve":"flat"}
+make a all-styles fusion theme in G harmonic minor 5/4 with phi climax	{"cmd":"compose","style":"fusion","key":"G","mode":"harmonic_minor","time_sig":"5/4","curve":"golden_ratio"}
+generate a Tchaikovsky dance in G major compound 6/8 at 112 bpm	{"cmd":"compose","style":"tchaikovsky","key":"G","mode":"major","time_sig":"6/8","bpm":112}
+modulate to the chromatic mediant at bar 3	{"cmd":"modulate","bar":3,"target":"chromatic_mediant"}
+lonely candlelit nocturne	{"cmd":"compose","style":"chopin","key":"A","mode":"minor","time_sig":"6/8","bpm":64,"curve":"golden_ratio","temperature":0.4}
+variation: parallel minor/major variation	{"cmd":"add_variation","kind":"parallel_mode"}
+new section in Ambient at 64 bpm with golden ratio	{"cmd":"add_section","style":"ambient","bpm":64,"curve":"golden_ratio"}
+misty morning in Paris in Eb	{"cmd":"compose","style":"debussy","key":"Eb","mode":"lydian","time_sig":"3/4","bpm":80,"curve":"golden_ratio","temperature":0.45}
+create an inversion variation	{"cmd":"add_variation","kind":"inversion"}
+add a new section: Beethoven	{"cmd":"add_section","style":"beethoven"}
+style symphonic Beethoven	{"cmd":"set_style","style":"beethoven"}
+append a Mendelssohn in Ab lydian 3/4 tempo 56 with even tension	{"cmd":"add_section","style":"mendelssohn","key":"Ab","mode":"lydian","time_sig":"3/4","bpm":56,"curve":"flat"}
+switch to mixed style	{"cmd":"set_style","style":"fusion"}
+make it sound like Beethoven symphonic	{"cmd":"set_style","style":"beethoven"}
+write a jazz in E min 138 bpm	{"cmd":"compose","style":"jazz","key":"E","mode":"minor","bpm":138}
+generate a Mendelssohn song in C# harmonic minor 160 bpm with fibonacci tension	{"cmd":"compose","style":"mendelssohn","key":"C#","mode":"harmonic_minor","bpm":160,"curve":"fibonacci"}
+variation: melodic inversion variation	{"cmd":"add_variation","kind":"inversion"}
+change chord at bar 3 to degree 2 major 7th	{"cmd":"set_chord","bar":3,"degree":2,"quality":"major7"}
+change key to C# minor	{"cmd":"set_key","key":"C#","mode":"minor"}
+compose a 24-bar impressionist Debussy in F Mixolydian at 92 bpm	{"cmd":"compose","style":"debussy","key":"F","mode":"mixolydian","bpm":92,"bars":24}
+compose a 12-bar song without words in E Mixolydian in 4/4 tempo 112 with fibonacci tension	{"cmd":"compose","style":"mendelssohn","key":"E","mode":"mixolydian","time_sig":"4/4","bpm":112,"bars":12,"curve":"fibonacci"}
+write a Tchaikovsky dance common time	{"cmd":"compose","style":"tchaikovsky","time_sig":"4/4"}
+compose a neural piano tune	{"cmd":"generate_piano_melody","temperature":0.65}
+change composer to Puccini opera	{"cmd":"set_style","style":"puccini"}
+new piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+change meter to waltz time	{"cmd":"set_time_sig","time_sig":"3/4"}
+write a 16-bar Beethoven symphonic piece in C harmonic min in 5/4 tempo 96	{"cmd":"compose","style":"beethoven","key":"C","mode":"harmonic_minor","time_sig":"5/4","bpm":96,"bars":16}
+write a 16-bar Bach invention study in F harmonic min march time	{"cmd":"compose","style":"bach","key":"F","mode":"harmonic_minor","time_sig":"2/4","bars":16}
+create a Mozart in C# Mixolydian 2/4 at 132 bpm	{"cmd":"compose","style":"classical","key":"C#","mode":"mixolydian","time_sig":"2/4","bpm":132}
+set tempo to 84 bpm	{"cmd":"set_tempo","bpm":84}
+new section in 8-bar Beethoven in G harmonic minor in 2/4 with fibonacci	{"cmd":"add_section","style":"beethoven","key":"G","mode":"harmonic_minor","time_sig":"2/4","bars":8,"curve":"fibonacci"}
+create a 8-bar romantic Chopin piece	{"cmd":"compose","style":"chopin","bars":8}
+add a inverted variation	{"cmd":"add_variation","kind":"inversion"}
+write a romantic Chopin section in A minor in 7/8	{"cmd":"compose","style":"chopin","key":"A","mode":"minor","time_sig":"7/8"}
+generate energetic variation	{"cmd":"add_variation","kind":"rhythmic_drive"}
+set key to G maj	{"cmd":"set_key","key":"G","mode":"major"}
+create a ballet waltz piece in F# Dorian march time tempo 138	{"cmd":"compose","style":"tchaikovsky","key":"F#","mode":"dorian","time_sig":"2/4","bpm":138}
+speed 64 bpm	{"cmd":"set_tempo","bpm":64}
+improvise a concert piano melody	{"cmd":"generate_piano_melody","temperature":0.45}
+baroque in Bb lydian 7/8 tempo 60	{"cmd":"compose","style":"baroque","key":"Bb","mode":"lydian","time_sig":"7/8","bpm":60}
+grand theatrical heartbreak in F	{"cmd":"compose","style":"puccini","key":"F","mode":"major","time_sig":"4/4","bpm":92,"curve":"golden_ratio","temperature":0.45}
+sweeping emotional crescendo in Eb	{"cmd":"compose","style":"puccini","key":"Eb","mode":"major","time_sig":"4/4","bpm":76,"curve":"golden_ratio","temperature":0.45}
+write a 8-bar baroque piece in B min march time 116 bpm	{"cmd":"compose","style":"baroque","key":"B","mode":"minor","time_sig":"2/4","bpm":116,"bars":8}
+elegant Viennese parlor	{"cmd":"compose","style":"classical","key":"C#","mode":"major","time_sig":"4/4","bpm":112,"curve":"golden_ratio","temperature":0.4}
+generate a 16-bar Maestro piano in A natural minor 5/4	{"cmd":"compose","style":"maestro","key":"A","mode":"minor","time_sig":"5/4","bars":16}
+gentle watery piano piece	{"cmd":"compose","style":"debussy","key":"E","mode":"lydian","time_sig":"3/4","bpm":88,"curve":"golden_ratio","temperature":0.45}
+new section in classical in Ab harmonic minor	{"cmd":"add_section","style":"classical","key":"Ab","mode":"harmonic_minor"}
+play a concert piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+write a new piano melody	{"cmd":"generate_piano_melody","temperature":0.65}
+duplicate section	{"cmd":"duplicate_section"}
+style Debussy	{"cmd":"set_style","style":"debussy"}
+make a 16-bar Debussy impression section in A harmonic min	{"cmd":"compose","style":"debussy","key":"A","mode":"harmonic_minor","bars":16}
+tempo 80 bpm	{"cmd":"set_tempo","bpm":80}
+generate a impressionist Debussy in F maj 4/4 at 138 bpm	{"cmd":"compose","style":"debussy","key":"F","mode":"major","time_sig":"4/4","bpm":138}
+at bar 7 change key to G mixolydian	{"cmd":"modulate","bar":7,"key":"G","mode":"mixolydian"}
+switch style to Jazz	{"cmd":"set_style","style":"jazz"}
+add a new section: 24-bar baroque in E min waltz time 160 bpm	{"cmd":"add_section","style":"baroque","key":"E","mode":"minor","time_sig":"3/4","bpm":160,"bars":24}
+variation: minore/maggiore variation	{"cmd":"add_variation","kind":"parallel_mode"}
+grand theatrical heartbreak	{"cmd":"compose","style":"puccini","key":"B","mode":"major","time_sig":"4/4","bpm":76,"curve":"golden_ratio","temperature":0.45}
+magical winter ballet waltz	{"cmd":"compose","style":"tchaikovsky","key":"Ab","mode":"major","time_sig":"3/4","bpm":120,"curve":"golden_ratio","temperature":0.45}
+add a contrasting Mendelssohn in G harmonic min	{"cmd":"add_section","style":"mendelssohn","key":"G","mode":"harmonic_minor"}
+speed 60 bpm	{"cmd":"set_tempo","bpm":60}
+append a 24-bar Mendelssohn song in Ab Lydian common time tempo 126	{"cmd":"add_section","style":"mendelssohn","key":"Ab","mode":"lydian","time_sig":"4/4","bpm":126,"bars":24}
+elegant Viennese parlor	{"cmd":"compose","style":"classical","key":"Bb","mode":"major","time_sig":"4/4","bpm":126,"curve":"golden_ratio","temperature":0.4}
+compose a fusion piece in Ab minor	{"cmd":"compose","style":"fusion","key":"Ab","mode":"minor"}
+dreamy impressionist waltz	{"cmd":"compose","style":"debussy","key":"G","mode":"lydian","time_sig":"3/4","bpm":88,"curve":"golden_ratio","temperature":0.45}
+set bar 2 chord to subdominant maj	{"cmd":"set_chord","bar":2,"degree":4,"quality":"major"}
+grand theatrical heartbreak	{"cmd":"compose","style":"puccini","key":"Ab","mode":"major","time_sig":"4/4","bpm":76,"curve":"golden_ratio","temperature":0.45}
+make a 8-bar Ambient theme in G maj with flat tension	{"cmd":"compose","style":"ambient","key":"G","mode":"major","bars":8,"curve":"flat"}
+try symphonic Beethoven instead	{"cmd":"set_style","style":"beethoven"}
+change meter to 5/4	{"cmd":"set_time_sig","time_sig":"5/4"}

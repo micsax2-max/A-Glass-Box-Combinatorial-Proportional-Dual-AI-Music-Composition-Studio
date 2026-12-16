@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="android/icon_master_512.png" alt="Wuerfel — Inspired by Mozart" width="140" />
+  <img src="icon_master_512.png" alt="Wuerfel — Inspired by Mozart" width="140" />
 </p>
 
 <h1 align="center">Wuerfel</h1>

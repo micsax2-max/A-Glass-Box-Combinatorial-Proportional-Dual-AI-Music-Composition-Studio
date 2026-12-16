@@ -1,0 +1,71 @@
+# Example Custom Wuerfel Composition Spec
+# Author custom chord progressions, proportional tension curves, bar locks, and solver weights.
+# Run with:
+#   cargo run --bin wuerfel -- --template templates/example_custom.toml -o custom.mid
+
+style = "jazz"
+instruments = [11, 4, 32] # Vibraphone, Electric Piano, Acoustic Bass
+
+[solver]
+seed = 2026
+temperature = 0.22
+beam_width = 24
+w_tension = 3.5
+w_seam = 1.8
+w_tessitura = 2.0
+w_variety = 1.6
+w_counterpoint = 2.0
+enable_glue = true
+
+[template]
+title = "Custom Dorian 8-Bar Sketch"
+bpm = 114
+
+[template.key]
+tonic = "D"
+mode = "Dorian"
+
+[template.time_signature]
+numerator = 4
+denominator = 4
+
+[template.curve]
+kind = "golden_ratio"
+climax_pos = 0.618
+start = 0.22
+peak = 0.92
+end = 0.18
+
+[[template.bars]]
+chord = { root_degree = 0, quality = "Minor7" }
+function = "Tonic"
+
+[[template.bars]]
+chord = { root_degree = 3, quality = "Dominant7" }
+function = "Predominant"
+
+[[template.bars]]
+chord = { root_degree = 1, quality = "Minor7" }
+function = "Predominant"
+
+[[template.bars]]
+chord = { root_degree = 4, quality = "Dominant7" }
+function = "Dominant"
+phrase_end = true
+
+[[template.bars]]
+chord = { root_degree = 5, quality = "HalfDiminished7" }
+function = "Tonic"
+
+[[template.bars]]
+chord = { root_degree = 1, quality = "Minor7" }
+function = "Predominant"
+
+[[template.bars]]
+chord = { root_degree = 4, quality = "Dominant7" }
+function = "Dominant"
+
+[[template.bars]]
+chord = { root_degree = 0, quality = "Minor7" }
+function = "Cadential"
+phrase_end = true
